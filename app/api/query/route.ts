@@ -2,6 +2,8 @@ import { GoogleGenerativeAI } from '@google/generative-ai';
 import { NextRequest, NextResponse } from 'next/server';
 import { DataSummary } from '@/lib/metrics';
 
+export const maxDuration = 30;
+
 const genAI = new GoogleGenerativeAI(process.env.GEMINI_API_KEY!);
 
 export async function POST(req: NextRequest) {
@@ -46,12 +48,18 @@ Answer in 2-3 sentences. Be specific and quantified. If the question can't be an
     const errMsg = String(error);
     if (errMsg.includes('429') || errMsg.includes('quota')) {
       return NextResponse.json(
-        { error: 'API quota exceeded. Please wait a moment and try again.', details: errMsg },
+        { error: 'API quota exceeded. Please wait a moment and try again.' },
         { status: 429 }
       );
     }
+    if (errMsg.includes('503')) {
+      return NextResponse.json(
+        { error: 'Gemini API temporarily unavailable. Please retry.' },
+        { status: 503 }
+      );
+    }
     return NextResponse.json(
-      { error: 'Failed to process query', details: errMsg },
+      { error: `Query failed: ${errMsg.slice(0, 200)}` },
       { status: 500 }
     );
   }

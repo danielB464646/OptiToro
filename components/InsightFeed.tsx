@@ -62,12 +62,18 @@ export default function InsightFeed({ dataSummary }: InsightFeedProps) {
         body: JSON.stringify(dataSummary),
       });
 
-      if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      const { insights: newInsights, generatedAt: genAt } = await res.json();
+      const json = await res.json();
+
+      if (!res.ok) {
+        throw new Error(json?.error ?? `HTTP ${res.status}`);
+      }
+
+      const { insights: newInsights, generatedAt: genAt } = json;
       setInsights(newInsights);
       setGeneratedAt(genAt);
     } catch (err) {
-      setError('Failed to generate insights. Check API key.');
+      const msg = err instanceof Error ? err.message : String(err);
+      setError(msg);
       console.error(err);
     } finally {
       setLoading(false);

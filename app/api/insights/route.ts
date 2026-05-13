@@ -2,6 +2,10 @@ import { GoogleGenerativeAI } from '@google/generative-ai';
 import { NextRequest, NextResponse } from 'next/server';
 import { DataSummary } from '@/lib/metrics';
 
+// Extend Vercel serverless function timeout (default is 10s on Hobby tier)
+// Gemini 2.5 Flash can take 10-20s on complex prompts
+export const maxDuration = 60;
+
 const genAI = new GoogleGenerativeAI(process.env.GEMINI_API_KEY!);
 
 export interface Insight {
@@ -85,14 +89,33 @@ Respond ONLY with a valid JSON array — no markdown, no explanation, just raw J
   } catch (error: unknown) {
     console.error('Insights API error:', error);
     const errMsg = String(error);
+
+    if (!process.env.GEMINI_API_KEY) {
+      return NextResponse.json(
+        { error: 'GEMINI_API_KEY environment variable is not set on this server.' },
+        { status: 500 }
+      );
+    }
     if (errMsg.includes('429') || errMsg.includes('quota')) {
       return NextResponse.json(
-        { error: 'API quota exceeded. Please wait a moment and try again.', details: errMsg },
+        { error: 'API quota exceeded. Please wait a moment and try again.' },
         { status: 429 }
       );
     }
+    if (errMsg.includes('503') || errMsg.includes('Service Unavailable')) {
+      return NextResponse.json(
+        { error: 'Gemini API is temporarily unavailable. Please retry in a moment.' },
+        { status: 503 }
+      );
+    }
+    if (errMsg.includes('404') || errMsg.includes('not found')) {
+      return NextResponse.json(
+        { error: `Model not available: ${errMsg.slice(0, 120)}` },
+        { status: 404 }
+      );
+    }
     return NextResponse.json(
-      { error: 'Failed to generate insights', details: errMsg },
+      { error: `Insight generation failed: ${errMsg.slice(0, 200)}` },
       { status: 500 }
     );
   }
