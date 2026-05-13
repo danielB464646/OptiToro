@@ -1,0 +1,131 @@
+date,department,tool,pricing_model,cost_usd,estimated_hours_saved,task_complexity
+2026-03-01,Customer Support,Intercom Fin,per-resolution,1050.00,320.0,Medium
+2026-03-01,R&D,GitHub Copilot,per-seat,400.00,210.0,High
+2026-03-02,Marketing,Midjourney,per-seat,600.00,35.0,Low
+2026-03-02,Ops,Notion AI,per-seat,150.00,105.0,Low
+2026-03-03,R&D,ChatGPT Plus,per-seat,800.00,45.0,Low
+2026-03-03,Customer Support,Zendesk AI,per-resolution,810.00,190.0,Medium
+2026-03-04,R&D,Gemini API,per-token,28.50,95.0,High
+2026-03-04,Marketing,Jasper,per-seat,450.00,65.0,Medium
+2026-03-05,Ops,Zapier AI,per-operation,270.00,140.0,Medium
+2026-03-05,Marketing,Canva Magic Studio,per-seat,120.00,30.0,Low
+2026-03-06,R&D,Cursor,per-seat,300.00,195.0,High
+2026-03-06,Customer Support,ChatGPT Plus,per-seat,100.00,20.0,Low
+2026-03-07,Ops,Claude API,per-token,40.00,55.0,Medium
+2026-03-07,Marketing,Copy.ai,per-seat,250.00,40.0,Low
+2026-03-08,R&D,Claude API,per-token,320.00,180.0,High
+2026-03-08,Ops,Otter.ai,per-seat,80.00,45.0,Low
+2026-03-09,Customer Support,Intercom Fin,per-resolution,1120.00,350.0,Medium
+2026-03-09,Marketing,Midjourney,per-seat,600.00,38.0,Low
+2026-03-10,R&D,ChatGPT Plus,per-seat,800.00,50.0,Low
+2026-03-10,Ops,Notion AI,per-seat,150.00,110.0,Low
+2026-03-11,R&D,Gemini API,per-token,35.00,105.0,High
+2026-03-11,Marketing,ChatGPT Plus,per-seat,200.00,22.0,Low
+2026-03-12,Customer Support,Zendesk AI,per-resolution,840.00,205.0,Medium
+2026-03-12,R&D,GitHub Copilot,per-seat,400.00,225.0,High
+2026-03-13,Ops,Zapier AI,per-operation,295.00,155.0,Medium
+2026-03-13,Marketing,Jasper,per-seat,450.00,70.0,Medium
+2026-03-14,R&D,Cursor,per-seat,300.00,205.0,High
+2026-03-14,Ops,Claude API,per-token,48.00,60.0,Medium
+2026-03-15,Customer Support,Intercom Fin,per-resolution,1180.00,375.0,Medium
+2026-03-15,R&D,Claude API,per-token,335.00,190.0,High
+2026-03-16,Marketing,Midjourney,per-seat,600.00,32.0,Low
+2026-03-16,Ops,Otter.ai,per-seat,80.00,48.0,Low
+2026-03-17,R&D,ChatGPT Plus,per-seat,800.00,52.0,Low
+2026-03-17,Marketing,Canva Magic Studio,per-seat,120.00,34.0,Low
+2026-03-18,Ops,Notion AI,per-seat,150.00,115.0,Low
+2026-03-18,Customer Support,ChatGPT Plus,per-seat,100.00,25.0,Low
+2026-03-19,R&D,Gemini API,per-token,42.00,120.0,High
+2026-03-19,Marketing,Copy.ai,per-seat,250.00,45.0,Low
+2026-03-20,R&D,GitHub Copilot,per-seat,400.00,235.0,High
+2026-03-20,Customer Support,Zendesk AI,per-resolution,870.00,215.0,Medium
+2026-03-21,Ops,Zapier AI,per-operation,315.00,165.0,Medium
+2026-03-21,Marketing,Jasper,per-seat,450.00,75.0,Medium
+2026-03-22,R&D,Cursor,per-seat,300.00,215.0,High
+2026-03-22,Ops,Claude API,per-token,52.00,65.0,Medium
+2026-03-23,Customer Support,Intercom Fin,per-resolution,1210.00,390.0,Medium
+2026-03-23,R&D,Claude API,per-token,350.00,200.0,High
+2026-03-24,Marketing,Midjourney,per-seat,600.00,36.0,Low
+2026-03-24,Ops,Otter.ai,per-seat,80.00,50.0,Low
+2026-03-25,R&D,ChatGPT Plus,per-seat,800.00,55.0,Low
+2026-03-25,Marketing,Canva Magic Studio,per-seat,120.00,38.0,Low
+2026-03-26,Ops,Notion AI,per-seat,150.00,120.0,Low
+2026-03-26,Customer Support,ChatGPT Plus,per-seat,100.00,28.0,Low
+2026-03-27,R&D,Gemini API,per-token,48.50,135.0,High
+2026-03-27,Marketing,Copy.ai,per-seat,250.00,48.0,Low
+2026-03-28,R&D,GitHub Copilot,per-seat,400.00,245.0,High
+2026-03-28,Customer Support,Zendesk AI,per-resolution,900.00,225.0,Medium
+2026-03-29,Ops,Zapier AI,per-operation,325.00,175.0,Medium
+2026-03-29,Marketing,Jasper,per-seat,450.00,80.0,Medium
+2026-03-30,R&D,Cursor,per-seat,300.00,225.0,High
+2026-03-30,Ops,Claude API,per-token,58.00,72.0,Medium
+2026-04-01,Customer Support,Intercom Fin,per-resolution,1150.00,380.0,Medium
+2026-04-01,R&D,GitHub Copilot,per-seat,400.00,240.0,High
+2026-04-02,Marketing,Midjourney,per-seat,600.00,40.0,Low
+2026-04-02,Ops,Notion AI,per-seat,150.00,115.0,Low
+2026-04-03,R&D,ChatGPT Plus,per-seat,800.00,55.0,Low
+2026-04-03,Customer Support,Zendesk AI,per-resolution,850.00,210.0,Medium
+2026-04-04,R&D,Gemini API,per-token,32.50,110.0,High
+2026-04-04,Marketing,Jasper,per-seat,450.00,75.0,Medium
+2026-04-05,Ops,Zapier AI,per-operation,290.00,160.0,Medium
+2026-04-05,Marketing,Canva Magic Studio,per-seat,120.00,35.0,Low
+2026-04-06,R&D,Cursor,per-seat,300.00,220.0,High
+2026-04-06,Customer Support,ChatGPT Plus,per-seat,100.00,25.0,Low
+2026-04-07,Ops,Claude API,per-token,45.00,60.0,Medium
+2026-04-07,Marketing,Copy.ai,per-seat,250.00,45.0,Low
+2026-04-08,R&D,Claude API,per-token,340.00,195.0,High
+2026-04-08,Ops,Otter.ai,per-seat,80.00,50.0,Low
+2026-04-09,Customer Support,Intercom Fin,per-resolution,1250.00,410.0,Medium
+2026-04-09,Marketing,Midjourney,per-seat,600.00,38.0,Low
+2026-04-10,R&D,ChatGPT Plus,per-seat,800.00,60.0,Low
+2026-04-10,Ops,Notion AI,per-seat,150.00,125.0,Low
+2026-04-11,R&D,Gemini API,per-token,48.00,135.0,High
+2026-04-11,Marketing,ChatGPT Plus,per-seat,200.00,20.0,Low
+2026-04-12,Customer Support,Zendesk AI,per-resolution,880.00,220.0,Medium
+2026-04-12,R&D,GitHub Copilot,per-seat,400.00,255.0,High
+2026-04-13,Ops,Zapier AI,per-operation,310.00,170.0,Medium
+2026-04-13,Marketing,Jasper,per-seat,450.00,85.0,Medium
+2026-04-14,R&D,Cursor,per-seat,300.00,230.0,High
+2026-04-14,Ops,Claude API,per-token,55.00,65.0,Medium
+2026-04-15,Customer Support,Intercom Fin,per-resolution,1100.00,370.0,Medium
+2026-04-15,R&D,Claude API,per-token,360.00,205.0,High
+2026-04-16,Marketing,Midjourney,per-seat,600.00,42.0,Low
+2026-04-16,Ops,Otter.ai,per-seat,80.00,48.0,Low
+2026-04-17,R&D,ChatGPT Plus,per-seat,800.00,58.0,Low
+2026-04-17,Marketing,Canva Magic Studio,per-seat,120.00,40.0,Low
+2026-04-18,Ops,Notion AI,per-seat,150.00,120.0,Low
+2026-04-18,Customer Support,ChatGPT Plus,per-seat,100.00,28.0,Low
+2026-04-19,R&D,Gemini API,per-token,52.50,145.0,High
+2026-04-19,Marketing,Copy.ai,per-seat,250.00,50.0,Low
+2026-04-20,R&D,GitHub Copilot,per-seat,400.00,260.0,High
+2026-04-20,Customer Support,Zendesk AI,per-resolution,920.00,235.0,Medium
+2026-04-21,Ops,Zapier AI,per-operation,330.00,180.0,Medium
+2026-04-21,Marketing,Jasper,per-seat,450.00,80.0,Medium
+2026-04-22,R&D,Cursor,per-seat,300.00,215.0,High
+2026-04-22,Ops,Claude API,per-token,60.00,70.0,Medium
+2026-04-23,Customer Support,Intercom Fin,per-resolution,1300.00,430.0,Medium
+2026-04-23,R&D,Claude API,per-token,380.00,215.0,High
+2026-04-24,Marketing,Midjourney,per-seat,600.00,35.0,Low
+2026-04-24,Ops,Otter.ai,per-seat,80.00,55.0,Low
+2026-04-25,R&D,ChatGPT Plus,per-seat,800.00,50.0,Low
+2026-04-25,Marketing,Canva Magic Studio,per-seat,120.00,38.0,Low
+2026-04-26,Ops,Notion AI,per-seat,150.00,130.0,Low
+2026-04-26,Customer Support,ChatGPT Plus,per-seat,100.00,22.0,Low
+2026-04-27,R&D,Gemini API,per-token,65.00,160.0,High
+2026-04-27,Marketing,Copy.ai,per-seat,250.00,42.0,Low
+2026-04-28,R&D,GitHub Copilot,per-seat,400.00,245.0,High
+2026-04-28,Customer Support,Zendesk AI,per-resolution,890.00,225.0,Medium
+2026-04-29,Ops,Zapier AI,per-operation,340.00,185.0,Medium
+2026-04-29,Marketing,Jasper,per-seat,450.00,88.0,Medium
+2026-04-30,R&D,Cursor,per-seat,300.00,240.0,High
+2026-04-30,Ops,Claude API,per-token,40.00,55.0,Medium
+2026-05-01,Customer Support,Intercom Fin,per-resolution,1350.00,450.0,Medium
+2026-05-02,R&D,Claude API,per-token,410.00,230.0,High
+2026-05-03,Marketing,Midjourney,per-seat,600.00,30.0,Low
+2026-05-04,Ops,Notion AI,per-seat,150.00,135.0,Low
+2026-05-05,R&D,ChatGPT Plus,per-seat,800.00,45.0,Low
+2026-05-06,Marketing,Canva Magic Studio,per-seat,120.00,45.0,Low
+2026-05-07,R&D,Gemini API,per-token,70.00,175.0,High
+2026-05-08,Customer Support,ChatGPT Plus,per-seat,100.00,20.0,Low
+2026-05-09,Ops,Otter.ai,per-seat,80.00,60.0,Low
+2026-05-10,Ops,Zapier AI,per-operation,360.00,195.0,Medium

@@ -1,0 +1,1261 @@
+date,department,employee_id,employee_name,tool,pricing_model,seats_purchased,cost_usd,estimated_hours_saved,task_complexity,sessions
+2025-01-01,R&D,emp_003,Ariel Cohen,Cursor,per-seat,10,332.61,32.61,High,7
+2025-01-01,Ops,emp_023,Dor Kagan,Notion AI,per-seat,25,8.92,14.50,Low,7
+2025-01-02,R&D,emp_002,Maya Shapiro,Gemini API,per-token,0,14.40,19.63,Medium,15
+2025-01-02,R&D,emp_006,Dana Katz,Claude API,per-token,0,38.64,25.92,High,10
+2025-01-02,Marketing,emp_013,Michal Dayan,Jasper,per-seat,6,43.01,7.88,Medium,7
+2025-01-02,Customer Support,emp_019,Gal Schwartz,Claude API,per-token,0,46.32,26.79,High,11
+2025-01-02,Ops,emp_020,Itay Berkowitz,Notion AI,per-seat,25,8.72,14.53,Medium,13
+2025-01-03,R&D,emp_005,Eitan Levy,ChatGPT Plus,per-seat,12,17.54,6.50,Medium,4
+2025-01-03,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,371.43,25.41,Medium,7
+2025-01-03,Customer Support,emp_015,Tamar Levi,Intercom Fin,per-resolution,0,1050.09,392.92,High,10
+2025-01-03,Ops,emp_022,Limor Ashkenazi,Notion AI,per-seat,25,7.87,13.41,Low,10
+2025-01-04,R&D,emp_006,Dana Katz,ChatGPT Plus,per-seat,12,19.20,6.89,Low,3
+2025-01-04,Marketing,emp_009,Shira Goldberg,Midjourney,per-seat,20,27.71,4.47,Low,7
+2025-01-04,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,33.99,5.94,Low,14
+2025-01-04,Customer Support,emp_015,Tamar Levi,Zendesk AI,per-resolution,0,870.32,228.52,Medium,12
+2025-01-05,Marketing,emp_010,Omer Peretz,Copy.ai,per-seat,5,35.34,6.04,Medium,6
+2025-01-05,Marketing,emp_011,Rachel Stern,Canva Magic Studio,per-seat,8,16.27,4.86,Low,14
+2025-01-05,Ops,emp_021,Nir Hazan,Claude API,per-token,0,46.37,21.74,High,14
+2025-01-06,Marketing,emp_012,Ben Avraham,ChatGPT Plus,per-seat,12,18.18,5.14,Low,13
+2025-01-06,Customer Support,emp_018,Hila Friedman,ChatGPT Plus,per-seat,12,18.87,7.05,Medium,6
+2025-01-07,R&D,emp_005,Eitan Levy,Cursor,per-seat,10,257.29,32.26,High,11
+2025-01-07,R&D,emp_005,Eitan Levy,Gemini API,per-token,0,10.78,26.41,Medium,15
+2025-01-07,Marketing,emp_010,Omer Peretz,Canva Magic Studio,per-seat,8,19.89,4.22,Low,7
+2025-01-08,R&D,emp_002,Maya Shapiro,GitHub Copilot,per-seat,15,476.96,33.61,Medium,3
+2025-01-08,Marketing,emp_009,Shira Goldberg,ChatGPT Plus,per-seat,12,18.87,6.20,Low,10
+2025-01-08,Ops,emp_020,Itay Berkowitz,Zapier AI,per-operation,0,274.88,149.12,Medium,14
+2025-01-08,Ops,emp_023,Dor Kagan,Zapier AI,per-operation,0,325.95,138.80,Medium,9
+2025-01-09,Marketing,emp_009,Shira Goldberg,Jasper,per-seat,6,52.88,9.25,Low,14
+2025-01-09,Marketing,emp_013,Michal Dayan,Canva Magic Studio,per-seat,8,19.37,4.45,Low,14
+2025-01-09,Customer Support,emp_018,Hila Friedman,Zendesk AI,per-resolution,0,863.05,243.51,Medium,5
+2025-01-09,Ops,emp_022,Limor Ashkenazi,Otter.ai,per-seat,10,7.58,4.95,Low,11
+2025-01-09,Ops,emp_023,Dor Kagan,Claude API,per-token,0,43.24,23.13,Medium,6
+2025-01-10,R&D,emp_003,Ariel Cohen,Claude API,per-token,0,47.45,21.85,High,7
+2025-01-10,R&D,emp_007,Yoav Mizrahi,GitHub Copilot,per-seat,15,377.94,29.78,High,11
+2025-01-10,R&D,emp_007,Yoav Mizrahi,Claude API,per-token,0,44.91,28.38,Medium,7
+2025-01-10,R&D,emp_008,Tal Rosen,ChatGPT Plus,per-seat,12,23.67,6.05,Low,13
+2025-01-10,Customer Support,emp_016,Yael Barak,ChatGPT Plus,per-seat,12,17.70,6.74,Low,12
+2025-01-10,Customer Support,emp_017,Ron Israeli,Zendesk AI,per-resolution,0,798.70,160.49,Medium,8
+2025-01-10,Ops,emp_020,Itay Berkowitz,Otter.ai,per-seat,10,9.11,5.85,Low,11
+2025-01-11,R&D,emp_001,Lior Ben-David,ChatGPT Plus,per-seat,12,19.52,7.05,Low,9
+2025-01-11,R&D,emp_003,Ariel Cohen,Gemini API,per-token,0,11.52,24.91,Medium,9
+2025-01-11,Marketing,emp_013,Michal Dayan,Midjourney,per-seat,20,30.57,5.35,Low,14
+2025-01-11,Ops,emp_021,Nir Hazan,Zapier AI,per-operation,0,249.91,173.73,Medium,7
+2025-01-11,R&D,emp_003,Ariel Cohen,Gemini API,per-token,0,5.14,105.79,High,12
+2025-01-12,R&D,emp_001,Lior Ben-David,GitHub Copilot,per-seat,15,349.04,29.33,High,4
+2025-01-12,Marketing,emp_010,Omer Peretz,Jasper,per-seat,6,49.70,8.52,Medium,15
+2025-01-12,Marketing,emp_012,Ben Avraham,Copy.ai,per-seat,5,42.29,5.25,Low,3
+2025-01-12,Customer Support,emp_016,Yael Barak,Zendesk AI,per-resolution,0,968.58,236.22,Medium,9
+2025-01-12,Customer Support,emp_017,Ron Israeli,Intercom Fin,per-resolution,0,1175.85,293.00,Medium,7
+2025-01-13,R&D,emp_002,Maya Shapiro,Claude API,per-token,0,48.07,28.12,High,4
+2025-01-13,R&D,emp_004,Noa Friedman,GitHub Copilot,per-seat,15,349.22,29.51,Medium,14
+2025-01-13,Marketing,emp_012,Ben Avraham,Jasper,per-seat,6,48.41,9.28,Medium,8
+2025-01-13,Customer Support,emp_014,Amir Cohen,ChatGPT Plus,per-seat,12,21.95,7.21,Low,9
+2025-01-13,Customer Support,emp_019,Gal Schwartz,ChatGPT Plus,per-seat,12,22.85,6.62,Low,7
+2025-01-14,R&D,emp_001,Lior Ben-David,Cursor,per-seat,10,317.05,39.19,High,12
+2025-01-14,R&D,emp_004,Noa Friedman,ChatGPT Plus,per-seat,12,17.32,4.81,Low,13
+2025-01-14,Customer Support,emp_014,Amir Cohen,Intercom Fin,per-resolution,0,1163.96,346.07,High,13
+2025-01-18,Marketing,emp_009,Shira Goldberg,ChatGPT Plus,per-seat,12,21.04,7.01,Low,5
+2025-01-19,R&D,emp_002,Maya Shapiro,Claude API,per-token,0,42.53,25.05,High,7
+2025-01-19,Marketing,emp_009,Shira Goldberg,Jasper,per-seat,6,43.54,8.94,Low,12
+2025-01-20,R&D,emp_005,Eitan Levy,Cursor,per-seat,10,276.05,30.94,High,7
+2025-01-21,R&D,emp_003,Ariel Cohen,Claude API,per-token,0,49.85,26.69,High,13
+2025-01-21,Customer Support,emp_015,Tamar Levi,Zendesk AI,per-resolution,0,700.83,241.46,Medium,4
+2025-01-24,R&D,emp_001,Lior Ben-David,GitHub Copilot,per-seat,15,454.45,32.77,High,6
+2025-02-01,Customer Support,emp_014,Amir Cohen,Intercom Fin,per-resolution,0,1104.51,382.23,High,14
+2025-02-02,Marketing,emp_010,Omer Peretz,Copy.ai,per-seat,5,37.21,7.37,Medium,7
+2025-02-02,Ops,emp_021,Nir Hazan,Claude API,per-token,0,38.93,31.11,High,12
+2025-02-02,Ops,emp_023,Dor Kagan,Notion AI,per-seat,25,6.97,14.35,Low,9
+2025-02-03,R&D,emp_004,Noa Friedman,ChatGPT Plus,per-seat,12,18.29,5.13,Low,9
+2025-02-03,Customer Support,emp_017,Ron Israeli,Intercom Fin,per-resolution,0,1234.31,365.68,Medium,4
+2025-02-03,Ops,emp_020,Itay Berkowitz,Zapier AI,per-operation,0,253.39,142.37,Medium,14
+2025-02-04,R&D,emp_007,Yoav Mizrahi,Claude API,per-token,0,49.66,30.04,High,3
+2025-02-04,Marketing,emp_013,Michal Dayan,Midjourney,per-seat,20,28.69,5.63,Low,10
+2025-02-04,Customer Support,emp_016,Yael Barak,Zendesk AI,per-resolution,0,933.41,235.10,Medium,10
+2025-02-04,Ops,emp_023,Dor Kagan,Zapier AI,per-operation,0,277.33,199.20,High,14
+2025-02-05,R&D,emp_003,Ariel Cohen,Claude API,per-token,0,42.84,23.21,High,4
+2025-02-05,Marketing,emp_012,Ben Avraham,ChatGPT Plus,per-seat,12,20.73,5.83,Low,13
+2025-02-06,R&D,emp_002,Maya Shapiro,Gemini API,per-token,0,11.16,24.48,High,4
+2025-02-06,R&D,emp_004,Noa Friedman,GitHub Copilot,per-seat,15,464.17,23.63,Medium,10
+2025-02-06,R&D,emp_007,Yoav Mizrahi,GitHub Copilot,per-seat,15,371.04,34.97,Medium,14
+2025-02-06,Marketing,emp_010,Omer Peretz,Canva Magic Studio,per-seat,8,14.94,3.95,Low,4
+2025-02-06,R&D,emp_003,Ariel Cohen,Gemini API,per-token,0,6.89,89.84,High,13
+2025-02-07,R&D,emp_006,Dana Katz,ChatGPT Plus,per-seat,12,20.19,5.75,Medium,8
+2025-02-07,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,28.28,4.31,Low,9
+2025-02-07,Customer Support,emp_019,Gal Schwartz,Claude API,per-token,0,43.10,24.51,High,14
+2025-02-08,R&D,emp_002,Maya Shapiro,Claude API,per-token,0,44.98,28.42,High,13
+2025-02-08,Customer Support,emp_015,Tamar Levi,Intercom Fin,per-resolution,0,1001.55,279.14,High,8
+2025-02-08,Customer Support,emp_015,Tamar Levi,Zendesk AI,per-resolution,0,810.12,215.87,Medium,10
+2025-02-08,Customer Support,emp_017,Ron Israeli,Zendesk AI,per-resolution,0,721.18,217.99,Medium,10
+2025-02-08,Customer Support,emp_018,Hila Friedman,Zendesk AI,per-resolution,0,795.70,225.15,Medium,13
+2025-02-08,Ops,emp_020,Itay Berkowitz,Notion AI,per-seat,25,8.50,10.59,Low,11
+2025-02-08,Ops,emp_022,Limor Ashkenazi,Notion AI,per-seat,25,7.73,13.21,Low,3
+2025-02-09,R&D,emp_005,Eitan Levy,Cursor,per-seat,10,271.63,28.81,High,7
+2025-02-09,Marketing,emp_009,Shira Goldberg,Midjourney,per-seat,20,25.98,5.90,Low,9
+2025-02-09,Marketing,emp_011,Rachel Stern,Canva Magic Studio,per-seat,8,14.99,4.43,Low,4
+2025-02-10,R&D,emp_001,Lior Ben-David,Cursor,per-seat,10,262.30,27.75,High,13
+2025-02-10,R&D,emp_001,Lior Ben-David,ChatGPT Plus,per-seat,12,17.94,4.91,Low,8
+2025-02-10,R&D,emp_002,Maya Shapiro,GitHub Copilot,per-seat,15,440.89,34.82,High,7
+2025-02-10,R&D,emp_006,Dana Katz,Claude API,per-token,0,40.89,22.26,High,11
+2025-02-11,R&D,emp_001,Lior Ben-David,GitHub Copilot,per-seat,15,392.02,24.59,High,7
+2025-02-11,R&D,emp_005,Eitan Levy,Gemini API,per-token,0,13.15,19.32,High,15
+2025-02-11,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,468.25,27.07,Medium,4
+2025-02-11,Marketing,emp_012,Ben Avraham,Copy.ai,per-seat,5,41.26,6.44,Low,8
+2025-02-11,Marketing,emp_013,Michal Dayan,Canva Magic Studio,per-seat,8,16.16,3.81,Low,7
+2025-02-11,Marketing,emp_013,Michal Dayan,Jasper,per-seat,6,50.56,8.61,Medium,9
+2025-02-11,Customer Support,emp_016,Yael Barak,ChatGPT Plus,per-seat,12,17.76,5.02,Low,4
+2025-02-11,Ops,emp_023,Dor Kagan,Claude API,per-token,0,43.94,21.07,High,5
+2025-02-12,R&D,emp_003,Ariel Cohen,Gemini API,per-token,0,11.19,27.38,High,4
+2025-02-12,Ops,emp_022,Limor Ashkenazi,Otter.ai,per-seat,10,8.23,7.32,Low,9
+2025-02-13,R&D,emp_003,Ariel Cohen,Cursor,per-seat,10,337.39,31.34,High,13
+2025-02-13,R&D,emp_005,Eitan Levy,ChatGPT Plus,per-seat,12,18.54,5.29,Medium,10
+2025-02-13,R&D,emp_008,Tal Rosen,ChatGPT Plus,per-seat,12,19.14,7.05,Low,4
+2025-02-13,Marketing,emp_009,Shira Goldberg,Jasper,per-seat,6,52.69,10.69,Medium,7
+2025-02-13,Marketing,emp_009,Shira Goldberg,ChatGPT Plus,per-seat,12,22.81,5.74,Low,5
+2025-02-13,Marketing,emp_010,Omer Peretz,Jasper,per-seat,6,55.21,9.76,Medium,10
+2025-02-13,Marketing,emp_012,Ben Avraham,Jasper,per-seat,6,44.49,9.76,Medium,6
+2025-02-13,Customer Support,emp_018,Hila Friedman,ChatGPT Plus,per-seat,12,22.35,5.25,Low,9
+2025-02-13,Customer Support,emp_019,Gal Schwartz,ChatGPT Plus,per-seat,12,21.82,6.03,Low,14
+2025-02-13,Ops,emp_020,Itay Berkowitz,Otter.ai,per-seat,10,7.62,6.12,Low,12
+2025-02-13,Ops,emp_021,Nir Hazan,Zapier AI,per-operation,0,318.05,155.28,High,5
+2025-02-14,Customer Support,emp_014,Amir Cohen,ChatGPT Plus,per-seat,12,22.27,7.40,Medium,15
+2025-02-16,R&D,emp_003,Ariel Cohen,Claude API,per-token,0,48.49,20.31,High,15
+2025-02-17,R&D,emp_002,Maya Shapiro,GitHub Copilot,per-seat,15,406.05,28.57,High,13
+2025-02-19,R&D,emp_001,Lior Ben-David,GitHub Copilot,per-seat,15,393.36,34.82,High,13
+2025-02-21,R&D,emp_003,Ariel Cohen,Cursor,per-seat,10,308.55,30.35,High,12
+2025-02-22,Customer Support,emp_015,Tamar Levi,Zendesk AI,per-resolution,0,818.27,168.55,Medium,14
+2025-02-23,Marketing,emp_009,Shira Goldberg,Jasper,per-seat,6,50.37,7.89,Medium,8
+2025-02-24,R&D,emp_001,Lior Ben-David,Cursor,per-seat,10,359.66,27.12,High,4
+2025-02-24,R&D,emp_005,Eitan Levy,Gemini API,per-token,0,13.38,25.56,Medium,5
+2025-02-25,Marketing,emp_009,Shira Goldberg,ChatGPT Plus,per-seat,12,19.02,7.24,Medium,7
+2025-03-01,Marketing,emp_012,Ben Avraham,Copy.ai,per-seat,5,31.83,5.90,Low,10
+2025-03-01,Marketing,emp_013,Michal Dayan,Canva Magic Studio,per-seat,8,16.39,3.20,Low,9
+2025-03-01,Marketing,emp_013,Michal Dayan,Jasper,per-seat,6,56.02,7.67,Medium,6
+2025-03-01,Customer Support,emp_017,Ron Israeli,Zendesk AI,per-resolution,0,912.05,197.08,Medium,15
+2025-03-02,R&D,emp_008,Tal Rosen,ChatGPT Plus,per-seat,12,22.28,5.34,Low,10
+2025-03-02,Marketing,emp_009,Shira Goldberg,Midjourney,per-seat,20,29.79,4.56,Low,7
+2025-03-02,Marketing,emp_009,Shira Goldberg,ChatGPT Plus,per-seat,12,20.86,5.32,Low,3
+2025-03-02,Marketing,emp_010,Omer Peretz,Copy.ai,per-seat,5,37.86,5.33,Medium,4
+2025-03-03,R&D,emp_003,Ariel Cohen,Claude API,per-token,0,44.39,26.45,High,14
+2025-03-03,Marketing,emp_009,Shira Goldberg,Jasper,per-seat,6,56.05,10.58,Low,11
+2025-03-03,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,26.41,4.44,Low,6
+2025-03-03,Marketing,emp_013,Michal Dayan,Midjourney,per-seat,20,28.05,4.30,Low,9
+2025-03-03,Customer Support,emp_015,Tamar Levi,Zendesk AI,per-resolution,0,776.71,234.26,Medium,9
+2025-03-03,Customer Support,emp_016,Yael Barak,Zendesk AI,per-resolution,0,785.54,231.65,Medium,4
+2025-03-04,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,378.73,24.92,Medium,13
+2025-03-05,R&D,emp_002,Maya Shapiro,GitHub Copilot,per-seat,15,366.78,30.55,High,15
+2025-03-05,R&D,emp_004,Noa Friedman,GitHub Copilot,per-seat,15,420.10,24.28,High,12
+2025-03-05,R&D,emp_005,Eitan Levy,Cursor,per-seat,10,257.82,25.79,High,12
+2025-03-06,R&D,emp_002,Maya Shapiro,Gemini API,per-token,0,11.78,24.61,Medium,9
+2025-03-06,R&D,emp_003,Ariel Cohen,Cursor,per-seat,10,279.42,32.61,High,10
+2025-03-06,R&D,emp_007,Yoav Mizrahi,GitHub Copilot,per-seat,15,354.42,32.74,Medium,13
+2025-03-06,Marketing,emp_010,Omer Peretz,Canva Magic Studio,per-seat,8,18.90,4.86,Low,13
+2025-03-06,Marketing,emp_012,Ben Avraham,Jasper,per-seat,6,45.97,8.89,Medium,10
+2025-03-07,R&D,emp_001,Lior Ben-David,GitHub Copilot,per-seat,15,476.62,29.32,High,11
+2025-03-07,R&D,emp_004,Noa Friedman,ChatGPT Plus,per-seat,12,21.12,5.64,Low,15
+2025-03-07,Marketing,emp_010,Omer Peretz,Jasper,per-seat,6,56.74,10.43,Medium,4
+2025-03-07,Customer Support,emp_014,Amir Cohen,Intercom Fin,per-resolution,0,1209.64,345.75,High,10
+2025-03-07,Ops,emp_022,Limor Ashkenazi,Notion AI,per-seat,25,6.99,12.56,Low,4
+2025-03-08,R&D,emp_005,Eitan Levy,ChatGPT Plus,per-seat,12,18.35,7.45,Medium,4
+2025-03-09,Marketing,emp_012,Ben Avraham,ChatGPT Plus,per-seat,12,17.77,6.51,Low,5
+2025-03-10,R&D,emp_006,Dana Katz,ChatGPT Plus,per-seat,12,22.55,7.37,Low,4
+2025-03-10,Customer Support,emp_018,Hila Friedman,ChatGPT Plus,per-seat,12,17.90,6.92,Low,7
+2025-03-10,Ops,emp_021,Nir Hazan,Zapier AI,per-operation,0,261.89,190.87,Medium,8
+2025-03-10,Ops,emp_023,Dor Kagan,Zapier AI,per-operation,0,284.40,147.56,Medium,10
+2025-03-11,R&D,emp_001,Lior Ben-David,ChatGPT Plus,per-seat,12,18.68,4.94,Low,8
+2025-03-11,R&D,emp_002,Maya Shapiro,Claude API,per-token,0,45.89,29.68,High,8
+2025-03-11,Customer Support,emp_016,Yael Barak,ChatGPT Plus,per-seat,12,20.72,6.71,Medium,13
+2025-03-11,Customer Support,emp_019,Gal Schwartz,Claude API,per-token,0,41.57,24.07,Medium,13
+2025-03-11,Customer Support,emp_019,Gal Schwartz,ChatGPT Plus,per-seat,12,19.01,6.94,Low,12
+2025-03-11,Ops,emp_023,Dor Kagan,Notion AI,per-seat,25,9.58,13.00,Medium,12
+2025-03-12,R&D,emp_007,Yoav Mizrahi,Claude API,per-token,0,51.43,27.82,Medium,13
+2025-03-12,Customer Support,emp_015,Tamar Levi,Intercom Fin,per-resolution,0,999.08,366.02,Medium,4
+2025-03-12,Ops,emp_020,Itay Berkowitz,Otter.ai,per-seat,10,7.37,6.22,Low,5
+2025-03-13,R&D,emp_003,Ariel Cohen,Gemini API,per-token,0,10.72,26.28,Medium,9
+2025-03-13,R&D,emp_005,Eitan Levy,Gemini API,per-token,0,12.89,24.44,Medium,13
+2025-03-13,R&D,emp_006,Dana Katz,Claude API,per-token,0,39.32,24.04,High,9
+2025-03-13,Marketing,emp_011,Rachel Stern,Canva Magic Studio,per-seat,8,17.72,4.11,Low,5
+2025-03-13,Customer Support,emp_014,Amir Cohen,ChatGPT Plus,per-seat,12,23.18,4.95,Low,5
+2025-03-13,Customer Support,emp_017,Ron Israeli,Intercom Fin,per-resolution,0,1250.88,390.81,Medium,10
+2025-03-13,Customer Support,emp_018,Hila Friedman,Zendesk AI,per-resolution,0,917.59,233.68,Medium,11
+2025-03-13,Ops,emp_020,Itay Berkowitz,Zapier AI,per-operation,0,293.80,163.69,High,11
+2025-03-13,Ops,emp_021,Nir Hazan,Claude API,per-token,0,49.01,26.83,Medium,13
+2025-03-13,Ops,emp_022,Limor Ashkenazi,Otter.ai,per-seat,10,8.81,5.08,Low,4
+2025-03-13,Ops,emp_023,Dor Kagan,Claude API,per-token,0,40.42,23.97,High,7
+2025-03-13,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,30.80,0.65,Low,60
+2025-03-14,R&D,emp_001,Lior Ben-David,Cursor,per-seat,10,295.89,34.58,High,12
+2025-03-14,Ops,emp_020,Itay Berkowitz,Notion AI,per-seat,25,7.00,14.41,Low,12
+2025-03-16,R&D,emp_003,Ariel Cohen,Cursor,per-seat,10,322.07,34.49,High,7
+2025-03-18,R&D,emp_002,Maya Shapiro,GitHub Copilot,per-seat,15,424.79,22.44,Medium,13
+2025-03-18,R&D,emp_005,Eitan Levy,Gemini API,per-token,0,10.58,26.93,Medium,12
+2025-03-21,Marketing,emp_009,Shira Goldberg,ChatGPT Plus,per-seat,12,17.84,5.31,Low,15
+2025-03-23,Marketing,emp_009,Shira Goldberg,Jasper,per-seat,6,56.41,9.56,Medium,11
+2025-03-24,R&D,emp_003,Ariel Cohen,Gemini API,per-token,0,5.71,95.23,High,11
+2025-03-25,R&D,emp_001,Lior Ben-David,GitHub Copilot,per-seat,15,344.24,34.50,High,3
+2025-03-25,R&D,emp_002,Maya Shapiro,Gemini API,per-token,0,12.66,25.41,Medium,6
+2025-03-26,R&D,emp_001,Lior Ben-David,Cursor,per-seat,10,299.91,36.21,High,12
+2025-03-27,Marketing,emp_009,Shira Goldberg,Midjourney,per-seat,20,32.87,5.07,Low,12
+2025-03-28,R&D,emp_001,Lior Ben-David,ChatGPT Plus,per-seat,12,18.36,4.88,Low,5
+2025-03-28,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,30.90,0.81,Low,60
+2025-04-01,R&D,emp_008,Tal Rosen,ChatGPT Plus,per-seat,12,20.73,1.70,Low,33
+2025-04-02,R&D,emp_004,Noa Friedman,GitHub Copilot,per-seat,15,416.74,32.14,High,13
+2025-04-02,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,453.86,24.12,High,10
+2025-04-03,R&D,emp_002,Maya Shapiro,Claude API,per-token,0,41.35,29.10,High,12
+2025-04-03,R&D,emp_003,Ariel Cohen,Claude API,per-token,0,47.51,24.16,High,3
+2025-04-03,R&D,emp_005,Eitan Levy,Gemini API,per-token,0,13.51,24.99,Medium,8
+2025-04-03,Marketing,emp_010,Omer Peretz,Copy.ai,per-seat,5,41.59,6.28,Low,14
+2025-04-03,Marketing,emp_013,Michal Dayan,Midjourney,per-seat,20,31.16,5.03,Low,15
+2025-04-03,Customer Support,emp_018,Hila Friedman,ChatGPT Plus,per-seat,12,23.89,6.90,Low,3
+2025-04-03,Customer Support,emp_018,Hila Friedman,Zendesk AI,per-resolution,0,791.41,249.89,Medium,14
+2025-04-03,Ops,emp_022,Limor Ashkenazi,Notion AI,per-seat,25,9.39,10.48,Low,14
+2025-04-04,R&D,emp_001,Lior Ben-David,GitHub Copilot,per-seat,15,421.32,22.74,High,5
+2025-04-04,R&D,emp_002,Maya Shapiro,Gemini API,per-token,0,13.56,27.41,Medium,12
+2025-04-04,Marketing,emp_012,Ben Avraham,Copy.ai,per-seat,5,38.56,6.04,Medium,5
+2025-04-04,Marketing,emp_012,Ben Avraham,ChatGPT Plus,per-seat,12,23.39,6.35,Low,8
+2025-04-04,Customer Support,emp_019,Gal Schwartz,ChatGPT Plus,per-seat,12,18.87,6.23,Low,4
+2025-04-04,Ops,emp_020,Itay Berkowitz,Otter.ai,per-seat,10,8.03,5.57,Low,11
+2025-04-04,Ops,emp_021,Nir Hazan,Claude API,per-token,0,40.75,26.02,High,14
+2025-04-05,R&D,emp_005,Eitan Levy,ChatGPT Plus,per-seat,12,23.17,5.20,Medium,8
+2025-04-05,Marketing,emp_012,Ben Avraham,Jasper,per-seat,6,51.78,10.59,Medium,7
+2025-04-05,Customer Support,emp_015,Tamar Levi,Intercom Fin,per-resolution,0,1150.57,338.45,Medium,13
+2025-04-05,Customer Support,emp_016,Yael Barak,ChatGPT Plus,per-seat,12,20.63,6.56,Low,10
+2025-04-05,Customer Support,emp_019,Gal Schwartz,Claude API,per-token,0,52.43,23.03,Medium,4
+2025-04-07,R&D,emp_001,Lior Ben-David,Cursor,per-seat,10,345.54,33.87,High,7
+2025-04-07,Marketing,emp_009,Shira Goldberg,Jasper,per-seat,6,50.68,10.83,Low,13
+2025-04-07,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,33.46,5.74,Low,11
+2025-04-07,Customer Support,emp_016,Yael Barak,Zendesk AI,per-resolution,0,789.27,233.73,Medium,9
+2025-04-07,Ops,emp_020,Itay Berkowitz,Notion AI,per-seat,25,8.94,14.05,Medium,9
+2025-04-07,Ops,emp_022,Limor Ashkenazi,Otter.ai,per-seat,10,8.15,6.32,Low,8
+2025-04-07,Ops,emp_023,Dor Kagan,Notion AI,per-seat,25,7.16,13.33,Low,6
+2025-04-08,Marketing,emp_010,Omer Peretz,Canva Magic Studio,per-seat,8,16.97,4.70,Low,11
+2025-04-08,Customer Support,emp_015,Tamar Levi,Zendesk AI,per-resolution,0,699.99,207.84,Medium,5
+2025-04-08,Customer Support,emp_017,Ron Israeli,Intercom Fin,per-resolution,0,929.52,298.12,High,13
+2025-04-08,Ops,emp_023,Dor Kagan,Zapier AI,per-operation,0,291.16,174.44,Medium,13
+2025-04-08,Ops,emp_023,Dor Kagan,Claude API,per-token,0,48.99,29.21,High,15
+2025-04-09,Marketing,emp_010,Omer Peretz,Jasper,per-seat,6,49.84,10.24,Low,8
+2025-04-09,Marketing,emp_011,Rachel Stern,Canva Magic Studio,per-seat,8,18.37,3.93,Low,5
+2025-04-09,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,26.43,0.93,Low,65
+2025-04-10,R&D,emp_004,Noa Friedman,ChatGPT Plus,per-seat,12,23.05,5.80,Medium,7
+2025-04-10,R&D,emp_007,Yoav Mizrahi,GitHub Copilot,per-seat,15,424.84,25.60,High,5
+2025-04-10,Marketing,emp_013,Michal Dayan,Jasper,per-seat,6,48.64,8.94,Medium,5
+2025-04-11,R&D,emp_005,Eitan Levy,Cursor,per-seat,10,258.50,33.20,High,12
+2025-04-11,R&D,emp_006,Dana Katz,Claude API,per-token,0,46.15,23.89,High,9
+2025-04-11,Ops,emp_021,Nir Hazan,Zapier AI,per-operation,0,312.22,147.30,Medium,11
+2025-04-12,R&D,emp_002,Maya Shapiro,GitHub Copilot,per-seat,15,410.02,28.96,Medium,8
+2025-04-12,R&D,emp_003,Ariel Cohen,Gemini API,per-token,0,10.74,24.28,Medium,12
+2025-04-12,R&D,emp_007,Yoav Mizrahi,Claude API,per-token,0,40.11,25.59,High,11
+2025-04-12,Marketing,emp_009,Shira Goldberg,Midjourney,per-seat,20,34.50,5.86,Low,11
+2025-04-12,Marketing,emp_013,Michal Dayan,Canva Magic Studio,per-seat,8,17.86,3.93,Low,9
+2025-04-12,Customer Support,emp_014,Amir Cohen,Intercom Fin,per-resolution,0,954.30,279.60,High,5
+2025-04-13,R&D,emp_001,Lior Ben-David,ChatGPT Plus,per-seat,12,22.01,6.78,Low,6
+2025-04-13,R&D,emp_006,Dana Katz,ChatGPT Plus,per-seat,12,18.34,6.28,Medium,10
+2025-04-13,Marketing,emp_009,Shira Goldberg,ChatGPT Plus,per-seat,12,20.12,6.55,Low,3
+2025-04-13,Customer Support,emp_017,Ron Israeli,Zendesk AI,per-resolution,0,978.68,167.05,Medium,5
+2025-04-13,Ops,emp_020,Itay Berkowitz,Zapier AI,per-operation,0,318.61,186.01,Medium,3
+2025-04-14,R&D,emp_003,Ariel Cohen,Cursor,per-seat,10,279.98,35.02,High,14
+2025-04-14,R&D,emp_008,Tal Rosen,ChatGPT Plus,per-seat,12,22.07,7.09,Medium,5
+2025-04-14,Customer Support,emp_014,Amir Cohen,ChatGPT Plus,per-seat,12,22.42,6.30,Medium,4
+2025-04-17,R&D,emp_003,Ariel Cohen,Gemini API,per-token,0,6.84,105.50,High,11
+2025-04-18,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,371.64,11.47,Low,60
+2025-04-19,Customer Support,emp_015,Tamar Levi,Intercom Fin,per-resolution,0,1095.83,402.60,Medium,13
+2025-04-19,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,393.38,8.97,Low,16
+2025-04-20,R&D,emp_002,Maya Shapiro,GitHub Copilot,per-seat,15,397.59,30.36,Medium,8
+2025-04-21,R&D,emp_005,Eitan Levy,ChatGPT Plus,per-seat,12,19.42,7.23,Low,8
+2025-04-22,R&D,emp_001,Lior Ben-David,GitHub Copilot,per-seat,15,468.92,30.93,High,5
+2025-04-22,Marketing,emp_009,Shira Goldberg,Midjourney,per-seat,20,31.18,4.21,Low,5
+2025-04-23,R&D,emp_001,Lior Ben-David,Cursor,per-seat,10,307.41,38.19,High,7
+2025-04-23,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,33.10,0.74,Low,40
+2025-04-24,R&D,emp_002,Maya Shapiro,Gemini API,per-token,0,12.93,17.96,Medium,6
+2025-04-25,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,370.45,13.78,Low,40
+2025-04-27,R&D,emp_003,Ariel Cohen,Cursor,per-seat,10,337.95,38.16,High,7
+2025-05-01,Ops,emp_020,Itay Berkowitz,Otter.ai,per-seat,10,9.00,4.84,Low,7
+2025-05-01,Ops,emp_023,Dor Kagan,Zapier AI,per-operation,0,249.72,142.50,Medium,10
+2025-05-02,R&D,emp_001,Lior Ben-David,Cursor,per-seat,10,330.26,38.27,High,12
+2025-05-02,Marketing,emp_009,Shira Goldberg,ChatGPT Plus,per-seat,12,20.64,7.08,Low,13
+2025-05-02,Marketing,emp_012,Ben Avraham,ChatGPT Plus,per-seat,12,19.63,5.15,Low,11
+2025-05-02,Customer Support,emp_015,Tamar Levi,Intercom Fin,per-resolution,0,1234.74,275.65,Medium,14
+2025-05-02,Ops,emp_023,Dor Kagan,Claude API,per-token,0,43.46,21.20,High,8
+2025-05-03,R&D,emp_006,Dana Katz,Claude API,per-token,0,47.42,27.30,High,5
+2025-05-04,R&D,emp_005,Eitan Levy,ChatGPT Plus,per-seat,12,18.73,4.95,Low,5
+2025-05-04,Marketing,emp_013,Michal Dayan,Canva Magic Studio,per-seat,8,14.99,4.22,Low,6
+2025-05-04,Customer Support,emp_018,Hila Friedman,Zendesk AI,per-resolution,0,836.37,166.28,Medium,12
+2025-05-04,Customer Support,emp_019,Gal Schwartz,ChatGPT Plus,per-seat,12,17.75,7.42,Low,11
+2025-05-05,R&D,emp_002,Maya Shapiro,Claude API,per-token,0,39.69,27.12,Medium,6
+2025-05-05,R&D,emp_003,Ariel Cohen,Claude API,per-token,0,41.79,22.22,High,13
+2025-05-05,Customer Support,emp_015,Tamar Levi,Zendesk AI,per-resolution,0,738.05,178.33,Medium,13
+2025-05-05,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,27.25,0.80,Low,55
+2025-05-06,R&D,emp_005,Eitan Levy,Gemini API,per-token,0,13.81,18.72,Medium,8
+2025-05-06,R&D,emp_008,Tal Rosen,ChatGPT Plus,per-seat,12,19.24,6.04,Medium,13
+2025-05-06,Marketing,emp_012,Ben Avraham,Jasper,per-seat,6,57.01,11.15,Medium,11
+2025-05-06,Customer Support,emp_014,Amir Cohen,Intercom Fin,per-resolution,0,1181.48,329.53,High,14
+2025-05-06,Customer Support,emp_016,Yael Barak,Zendesk AI,per-resolution,0,820.49,172.20,Medium,11
+2025-05-06,Ops,emp_020,Itay Berkowitz,Zapier AI,per-operation,0,310.86,162.50,Medium,14
+2025-05-07,Marketing,emp_010,Omer Peretz,Canva Magic Studio,per-seat,8,14.64,4.60,Low,4
+2025-05-07,Customer Support,emp_017,Ron Israeli,Intercom Fin,per-resolution,0,1012.30,390.83,Medium,10
+2025-05-08,R&D,emp_001,Lior Ben-David,GitHub Copilot,per-seat,15,346.67,23.37,High,10
+2025-05-08,R&D,emp_001,Lior Ben-David,ChatGPT Plus,per-seat,12,19.70,6.47,Low,5
+2025-05-08,R&D,emp_003,Ariel Cohen,Gemini API,per-token,0,12.57,25.32,High,7
+2025-05-08,R&D,emp_004,Noa Friedman,GitHub Copilot,per-seat,15,407.71,32.05,High,14
+2025-05-08,Customer Support,emp_016,Yael Barak,ChatGPT Plus,per-seat,12,22.28,6.30,Low,9
+2025-05-09,R&D,emp_002,Maya Shapiro,Gemini API,per-token,0,13.09,25.86,Medium,4
+2025-05-09,R&D,emp_003,Ariel Cohen,Cursor,per-seat,10,278.53,33.37,High,4
+2025-05-09,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,359.56,26.65,High,15
+2025-05-09,Marketing,emp_010,Omer Peretz,Jasper,per-seat,6,55.81,9.01,Medium,13
+2025-05-09,Marketing,emp_010,Omer Peretz,Copy.ai,per-seat,5,33.22,5.93,Low,9
+2025-05-09,Marketing,emp_011,Rachel Stern,Canva Magic Studio,per-seat,8,19.55,3.95,Low,9
+2025-05-09,Marketing,emp_012,Ben Avraham,Copy.ai,per-seat,5,42.18,6.48,Low,11
+2025-05-09,Marketing,emp_013,Michal Dayan,Midjourney,per-seat,20,34.61,5.82,Low,12
+2025-05-10,R&D,emp_004,Noa Friedman,ChatGPT Plus,per-seat,12,18.58,6.10,Medium,10
+2025-05-10,Marketing,emp_013,Michal Dayan,Jasper,per-seat,6,49.72,7.61,Medium,10
+2025-05-10,Customer Support,emp_018,Hila Friedman,ChatGPT Plus,per-seat,12,21.71,5.25,Low,3
+2025-05-10,Ops,emp_020,Itay Berkowitz,Notion AI,per-seat,25,6.88,11.09,Low,12
+2025-05-10,Ops,emp_022,Limor Ashkenazi,Otter.ai,per-seat,10,8.82,6.33,Low,6
+2025-05-10,Ops,emp_023,Dor Kagan,Notion AI,per-seat,25,9.24,12.27,Low,15
+2025-05-11,R&D,emp_002,Maya Shapiro,GitHub Copilot,per-seat,15,450.26,34.17,Medium,6
+2025-05-11,R&D,emp_005,Eitan Levy,Cursor,per-seat,10,263.79,34.08,High,4
+2025-05-11,Customer Support,emp_017,Ron Israeli,Zendesk AI,per-resolution,0,708.03,214.69,Medium,4
+2025-05-11,Ops,emp_021,Nir Hazan,Claude API,per-token,0,46.11,31.17,High,6
+2025-05-12,R&D,emp_007,Yoav Mizrahi,Claude API,per-token,0,48.93,29.61,High,9
+2025-05-12,Marketing,emp_009,Shira Goldberg,Midjourney,per-seat,20,32.54,5.00,Low,7
+2025-05-12,Marketing,emp_009,Shira Goldberg,Jasper,per-seat,6,58.30,9.47,Medium,6
+2025-05-12,Customer Support,emp_019,Gal Schwartz,Claude API,per-token,0,43.75,26.55,High,5
+2025-05-12,Ops,emp_022,Limor Ashkenazi,Notion AI,per-seat,25,9.00,13.75,Low,7
+2025-05-12,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,386.26,12.58,Low,24
+2025-05-13,R&D,emp_007,Yoav Mizrahi,GitHub Copilot,per-seat,15,355.04,23.54,Medium,13
+2025-05-13,Customer Support,emp_014,Amir Cohen,ChatGPT Plus,per-seat,12,20.88,5.63,Medium,14
+2025-05-14,R&D,emp_006,Dana Katz,ChatGPT Plus,per-seat,12,18.40,4.92,Medium,7
+2025-05-14,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,26.68,4.26,Low,14
+2025-05-14,Ops,emp_021,Nir Hazan,Zapier AI,per-operation,0,299.19,142.92,Medium,8
+2025-05-14,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,25.61,0.68,Low,55
+2025-05-19,R&D,emp_001,Lior Ben-David,ChatGPT Plus,per-seat,12,21.92,4.86,Medium,13
+2025-05-19,R&D,emp_008,Tal Rosen,ChatGPT Plus,per-seat,12,17.42,2.02,Low,36
+2025-05-19,R&D,emp_003,Ariel Cohen,Gemini API,per-token,0,6.70,93.10,High,12
+2025-05-20,R&D,emp_001,Lior Ben-David,GitHub Copilot,per-seat,15,478.18,27.52,Medium,11
+2025-05-20,R&D,emp_002,Maya Shapiro,GitHub Copilot,per-seat,15,455.61,26.81,Medium,5
+2025-05-20,R&D,emp_002,Maya Shapiro,Gemini API,per-token,0,12.20,24.21,Medium,13
+2025-05-20,R&D,emp_005,Eitan Levy,Gemini API,per-token,0,11.27,25.53,High,14
+2025-05-24,R&D,emp_005,Eitan Levy,ChatGPT Plus,per-seat,12,22.84,4.89,Medium,7
+2025-05-25,R&D,emp_002,Maya Shapiro,Claude API,per-token,0,45.41,24.36,Medium,12
+2025-05-25,Marketing,emp_009,Shira Goldberg,Midjourney,per-seat,20,34.72,5.51,Low,6
+2025-05-25,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,386.97,9.99,Low,36
+2025-05-26,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,348.90,9.85,Low,56
+2025-05-27,Customer Support,emp_015,Tamar Levi,Intercom Fin,per-resolution,0,1095.22,365.98,High,7
+2025-06-02,R&D,emp_004,Noa Friedman,GitHub Copilot,per-seat,15,428.14,29.18,High,7
+2025-06-02,Marketing,emp_009,Shira Goldberg,ChatGPT Plus,per-seat,12,22.09,5.13,Low,8
+2025-06-02,Customer Support,emp_018,Hila Friedman,Zendesk AI,per-resolution,0,788.50,222.97,Medium,7
+2025-06-03,R&D,emp_002,Maya Shapiro,Claude API,per-token,0,47.28,27.57,High,14
+2025-06-03,R&D,emp_006,Dana Katz,Claude API,per-token,0,48.17,21.55,High,10
+2025-06-03,Marketing,emp_013,Michal Dayan,Canva Magic Studio,per-seat,8,15.09,3.38,Low,14
+2025-06-03,Customer Support,emp_015,Tamar Levi,Zendesk AI,per-resolution,0,933.67,243.98,Medium,12
+2025-06-03,Customer Support,emp_019,Gal Schwartz,Claude API,per-token,0,39.98,25.13,High,13
+2025-06-04,R&D,emp_003,Ariel Cohen,Gemini API,per-token,0,13.16,27.46,Medium,12
+2025-06-04,R&D,emp_003,Ariel Cohen,Cursor,per-seat,10,274.60,31.83,High,13
+2025-06-04,Marketing,emp_010,Omer Peretz,Canva Magic Studio,per-seat,8,14.60,4.29,Low,12
+2025-06-04,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,31.17,6.02,Low,4
+2025-06-04,Marketing,emp_013,Michal Dayan,Jasper,per-seat,6,54.23,10.12,Low,10
+2025-06-04,Customer Support,emp_016,Yael Barak,ChatGPT Plus,per-seat,12,23.24,6.39,Low,9
+2025-06-05,R&D,emp_001,Lior Ben-David,GitHub Copilot,per-seat,15,444.38,28.79,High,6
+2025-06-05,R&D,emp_001,Lior Ben-David,Cursor,per-seat,10,289.79,39.13,High,6
+2025-06-05,R&D,emp_001,Lior Ben-David,ChatGPT Plus,per-seat,12,21.21,6.06,Low,9
+2025-06-05,R&D,emp_002,Maya Shapiro,Gemini API,per-token,0,11.95,23.34,Medium,8
+2025-06-05,R&D,emp_003,Ariel Cohen,Claude API,per-token,0,47.97,21.51,Medium,4
+2025-06-05,R&D,emp_004,Noa Friedman,ChatGPT Plus,per-seat,12,22.94,7.46,Low,6
+2025-06-05,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,368.00,28.47,Medium,4
+2025-06-05,Customer Support,emp_016,Yael Barak,Zendesk AI,per-resolution,0,964.79,226.40,Medium,4
+2025-06-05,Ops,emp_022,Limor Ashkenazi,Notion AI,per-seat,25,7.27,14.12,Low,3
+2025-06-06,Customer Support,emp_014,Amir Cohen,Intercom Fin,per-resolution,0,1026.76,357.83,High,9
+2025-06-07,R&D,emp_008,Tal Rosen,ChatGPT Plus,per-seat,12,19.43,6.47,Medium,14
+2025-06-07,Ops,emp_020,Itay Berkowitz,Otter.ai,per-seat,10,7.58,7.19,Low,7
+2025-06-07,Ops,emp_021,Nir Hazan,Claude API,per-token,0,42.72,28.91,Medium,9
+2025-06-08,R&D,emp_002,Maya Shapiro,GitHub Copilot,per-seat,15,410.73,30.12,Medium,7
+2025-06-08,Customer Support,emp_015,Tamar Levi,Intercom Fin,per-resolution,0,1186.66,364.17,Medium,8
+2025-06-08,Customer Support,emp_018,Hila Friedman,ChatGPT Plus,per-seat,12,19.81,5.41,Low,8
+2025-06-08,Ops,emp_023,Dor Kagan,Claude API,per-token,0,42.21,26.31,High,15
+2025-06-08,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,343.15,10.38,Low,52
+2025-06-09,R&D,emp_007,Yoav Mizrahi,Claude API,per-token,0,51.09,23.25,High,13
+2025-06-09,Marketing,emp_010,Omer Peretz,Jasper,per-seat,6,52.65,9.43,Low,10
+2025-06-09,Ops,emp_022,Limor Ashkenazi,Otter.ai,per-seat,10,8.87,5.39,Low,6
+2025-06-09,Ops,emp_023,Dor Kagan,Zapier AI,per-operation,0,300.89,197.66,High,4
+2025-06-10,Marketing,emp_011,Rachel Stern,Canva Magic Studio,per-seat,8,16.06,4.82,Low,10
+2025-06-10,Marketing,emp_012,Ben Avraham,ChatGPT Plus,per-seat,12,20.75,5.57,Low,7
+2025-06-10,Marketing,emp_012,Ben Avraham,Jasper,per-seat,6,53.16,10.61,Medium,13
+2025-06-10,Marketing,emp_013,Michal Dayan,Midjourney,per-seat,20,29.99,5.90,Low,11
+2025-06-10,Ops,emp_023,Dor Kagan,Notion AI,per-seat,25,8.81,14.56,Low,7
+2025-06-10,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,34.28,0.60,Low,45
+2025-06-11,R&D,emp_005,Eitan Levy,Gemini API,per-token,0,13.90,23.43,Medium,14
+2025-06-11,Marketing,emp_009,Shira Goldberg,Jasper,per-seat,6,48.67,8.58,Medium,12
+2025-06-11,Marketing,emp_012,Ben Avraham,Copy.ai,per-seat,5,41.25,6.55,Low,7
+2025-06-11,Customer Support,emp_019,Gal Schwartz,ChatGPT Plus,per-seat,12,17.61,6.93,Low,10
+2025-06-11,Ops,emp_021,Nir Hazan,Zapier AI,per-operation,0,274.72,192.56,Medium,10
+2025-06-12,Marketing,emp_009,Shira Goldberg,Midjourney,per-seat,20,31.79,5.65,Low,11
+2025-06-12,Marketing,emp_010,Omer Peretz,Copy.ai,per-seat,5,33.86,7.06,Medium,12
+2025-06-12,Customer Support,emp_014,Amir Cohen,ChatGPT Plus,per-seat,12,17.90,4.92,Medium,14
+2025-06-12,Ops,emp_020,Itay Berkowitz,Notion AI,per-seat,25,7.13,9.67,Medium,3
+2025-06-12,Ops,emp_020,Itay Berkowitz,Zapier AI,per-operation,0,333.11,198.90,Medium,4
+2025-06-13,R&D,emp_005,Eitan Levy,Cursor,per-seat,10,266.96,39.80,High,9
+2025-06-13,R&D,emp_005,Eitan Levy,ChatGPT Plus,per-seat,12,19.63,6.79,Low,12
+2025-06-13,R&D,emp_006,Dana Katz,ChatGPT Plus,per-seat,12,20.55,5.53,Low,10
+2025-06-13,R&D,emp_007,Yoav Mizrahi,GitHub Copilot,per-seat,15,428.52,29.06,Medium,12
+2025-06-13,Customer Support,emp_017,Ron Israeli,Intercom Fin,per-resolution,0,1073.51,382.27,Medium,9
+2025-06-13,Customer Support,emp_019,Gal Schwartz,Claude API,per-token,0,119.00,5.73,Low,84
+2025-06-14,Customer Support,emp_017,Ron Israeli,Zendesk AI,per-resolution,0,728.64,162.08,Medium,6
+2025-06-14,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,470.96,9.19,Low,28
+2025-06-15,R&D,emp_001,Lior Ben-David,Cursor,per-seat,10,274.51,37.74,High,6
+2025-06-21,Marketing,emp_009,Shira Goldberg,Jasper,per-seat,6,53.28,7.65,Low,13
+2025-06-21,R&D,emp_008,Tal Rosen,ChatGPT Plus,per-seat,12,18.99,1.79,Low,18
+2025-06-21,R&D,emp_003,Ariel Cohen,Gemini API,per-token,0,5.52,105.14,High,8
+2025-06-23,R&D,emp_002,Maya Shapiro,Gemini API,per-token,0,10.21,22.47,Medium,6
+2025-06-23,R&D,emp_003,Ariel Cohen,Claude API,per-token,0,41.98,21.91,High,12
+2025-06-23,R&D,emp_005,Eitan Levy,Gemini API,per-token,0,10.35,24.00,Medium,6
+2025-06-23,Marketing,emp_009,Shira Goldberg,Midjourney,per-seat,20,26.02,6.02,Low,6
+2025-06-25,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,27.01,0.68,Low,45
+2025-06-26,R&D,emp_001,Lior Ben-David,GitHub Copilot,per-seat,15,424.26,25.71,Medium,13
+2025-06-26,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,437.60,10.26,Low,16
+2025-06-27,R&D,emp_001,Lior Ben-David,ChatGPT Plus,per-seat,12,18.09,5.52,Low,5
+2025-06-27,Customer Support,emp_015,Tamar Levi,Intercom Fin,per-resolution,0,1118.51,369.43,Medium,8
+2025-07-01,R&D,emp_002,Maya Shapiro,GitHub Copilot,per-seat,15,372.67,32.68,Medium,6
+2025-07-01,R&D,emp_003,Ariel Cohen,Claude API,per-token,0,39.08,27.48,Medium,12
+2025-07-01,R&D,emp_004,Noa Friedman,ChatGPT Plus,per-seat,12,20.23,6.93,Medium,12
+2025-07-01,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,35.59,5.40,Low,9
+2025-07-02,R&D,emp_002,Maya Shapiro,Gemini API,per-token,0,10.57,20.98,High,9
+2025-07-02,Marketing,emp_010,Omer Peretz,Copy.ai,per-seat,5,30.94,5.55,Medium,5
+2025-07-02,Marketing,emp_012,Ben Avraham,Copy.ai,per-seat,5,36.97,6.98,Low,6
+2025-07-02,Customer Support,emp_018,Hila Friedman,Zendesk AI,per-resolution,0,828.34,166.69,Medium,10
+2025-07-02,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,30.16,0.60,Low,35
+2025-07-03,R&D,emp_008,Tal Rosen,ChatGPT Plus,per-seat,12,17.84,5.19,Low,8
+2025-07-03,Marketing,emp_013,Michal Dayan,Jasper,per-seat,6,53.74,7.74,Medium,10
+2025-07-03,Customer Support,emp_017,Ron Israeli,Intercom Fin,per-resolution,0,1032.44,384.45,Medium,14
+2025-07-03,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,387.49,10.16,Low,12
+2025-07-04,R&D,emp_002,Maya Shapiro,Claude API,per-token,0,41.62,31.04,High,8
+2025-07-04,Marketing,emp_009,Shira Goldberg,ChatGPT Plus,per-seat,12,17.94,4.94,Low,12
+2025-07-04,Marketing,emp_010,Omer Peretz,Canva Magic Studio,per-seat,8,15.40,3.85,Low,9
+2025-07-04,Marketing,emp_011,Rachel Stern,Canva Magic Studio,per-seat,8,17.36,3.71,Low,6
+2025-07-04,Ops,emp_020,Itay Berkowitz,Notion AI,per-seat,25,8.94,13.70,Low,13
+2025-07-04,Ops,emp_021,Nir Hazan,Claude API,per-token,0,49.94,21.75,Medium,3
+2025-07-05,R&D,emp_003,Ariel Cohen,Cursor,per-seat,10,283.65,38.18,High,14
+2025-07-05,Marketing,emp_013,Michal Dayan,Midjourney,per-seat,20,28.98,5.38,Low,3
+2025-07-05,Customer Support,emp_018,Hila Friedman,ChatGPT Plus,per-seat,12,20.67,5.04,Medium,14
+2025-07-05,Ops,emp_023,Dor Kagan,Notion AI,per-seat,25,8.82,12.05,Low,8
+2025-07-06,R&D,emp_001,Lior Ben-David,GitHub Copilot,per-seat,15,469.97,23.47,High,8
+2025-07-06,R&D,emp_001,Lior Ben-David,ChatGPT Plus,per-seat,12,21.51,7.38,Low,14
+2025-07-06,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,462.55,11.22,Low,44
+2025-07-06,R&D,emp_008,Tal Rosen,ChatGPT Plus,per-seat,12,17.33,1.84,Low,45
+2025-07-07,R&D,emp_001,Lior Ben-David,Cursor,per-seat,10,356.86,31.32,High,8
+2025-07-07,R&D,emp_005,Eitan Levy,ChatGPT Plus,per-seat,12,17.59,6.02,Medium,14
+2025-07-07,Customer Support,emp_016,Yael Barak,Zendesk AI,per-resolution,0,892.64,237.68,Medium,8
+2025-07-07,Customer Support,emp_017,Ron Israeli,Zendesk AI,per-resolution,0,950.75,237.47,Medium,13
+2025-07-07,Ops,emp_020,Itay Berkowitz,Otter.ai,per-seat,10,9.25,6.65,Low,15
+2025-07-08,R&D,emp_005,Eitan Levy,Gemini API,per-token,0,12.70,24.43,Medium,9
+2025-07-08,Marketing,emp_009,Shira Goldberg,Midjourney,per-seat,20,33.11,5.74,Low,13
+2025-07-08,Customer Support,emp_014,Amir Cohen,Intercom Fin,per-resolution,0,1071.10,306.01,Medium,14
+2025-07-08,Customer Support,emp_014,Amir Cohen,ChatGPT Plus,per-seat,12,23.55,6.04,Medium,11
+2025-07-08,Customer Support,emp_019,Gal Schwartz,Claude API,per-token,0,40.72,20.64,Medium,3
+2025-07-09,R&D,emp_006,Dana Katz,Claude API,per-token,0,44.44,26.01,High,3
+2025-07-09,Marketing,emp_010,Omer Peretz,Jasper,per-seat,6,43.36,9.40,Medium,4
+2025-07-09,Marketing,emp_013,Michal Dayan,Canva Magic Studio,per-seat,8,15.94,4.30,Low,3
+2025-07-09,Customer Support,emp_016,Yael Barak,ChatGPT Plus,per-seat,12,23.27,6.94,Medium,7
+2025-07-09,Ops,emp_021,Nir Hazan,Zapier AI,per-operation,0,335.19,195.44,Medium,3
+2025-07-10,R&D,emp_007,Yoav Mizrahi,GitHub Copilot,per-seat,15,435.32,27.86,Medium,14
+2025-07-10,Marketing,emp_009,Shira Goldberg,Jasper,per-seat,6,43.20,8.43,Medium,3
+2025-07-10,Ops,emp_022,Limor Ashkenazi,Otter.ai,per-seat,10,7.92,6.32,Low,7
+2025-07-10,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,34.13,0.74,Low,15
+2025-07-11,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,469.33,32.82,High,10
+2025-07-11,Customer Support,emp_015,Tamar Levi,Zendesk AI,per-resolution,0,933.38,241.31,Medium,9
+2025-07-11,Ops,emp_020,Itay Berkowitz,Zapier AI,per-operation,0,247.02,134.10,Medium,6
+2025-07-11,Ops,emp_023,Dor Kagan,Zapier AI,per-operation,0,314.88,199.62,Medium,8
+2025-07-11,R&D,emp_003,Ariel Cohen,Gemini API,per-token,0,7.02,94.30,High,13
+2025-07-11,Customer Support,emp_017,Ron Israeli,Intercom Fin,per-resolution,0,1602.84,467.85,Medium,13
+2025-07-12,R&D,emp_003,Ariel Cohen,Gemini API,per-token,0,13.43,24.33,High,12
+2025-07-12,R&D,emp_004,Noa Friedman,GitHub Copilot,per-seat,15,424.62,29.28,High,13
+2025-07-12,Customer Support,emp_015,Tamar Levi,Intercom Fin,per-resolution,0,1232.53,289.96,Medium,13
+2025-07-13,R&D,emp_005,Eitan Levy,Cursor,per-seat,10,264.33,28.31,High,14
+2025-07-13,R&D,emp_006,Dana Katz,ChatGPT Plus,per-seat,12,19.43,5.06,Low,6
+2025-07-13,Marketing,emp_012,Ben Avraham,ChatGPT Plus,per-seat,12,23.78,7.21,Medium,4
+2025-07-13,Marketing,emp_012,Ben Avraham,Jasper,per-seat,6,57.56,11.16,Medium,6
+2025-07-13,Customer Support,emp_019,Gal Schwartz,ChatGPT Plus,per-seat,12,23.78,6.04,Medium,15
+2025-07-13,Ops,emp_022,Limor Ashkenazi,Notion AI,per-seat,25,7.31,14.68,Medium,12
+2025-07-13,Ops,emp_023,Dor Kagan,Claude API,per-token,0,45.51,31.05,High,4
+2025-07-13,Customer Support,emp_014,Amir Cohen,Intercom Fin,per-resolution,0,1536.96,493.18,Medium,11
+2025-07-14,R&D,emp_007,Yoav Mizrahi,Claude API,per-token,0,44.29,24.80,Medium,14
+2025-07-14,Customer Support,emp_019,Gal Schwartz,Claude API,per-token,0,100.87,7.36,Low,72
+2025-07-15,Customer Support,emp_015,Tamar Levi,Intercom Fin,per-resolution,0,1473.77,416.61,Medium,9
+2025-07-19,R&D,emp_001,Lior Ben-David,Cursor,per-seat,10,308.11,39.74,High,4
+2025-07-21,R&D,emp_001,Lior Ben-David,GitHub Copilot,per-seat,15,362.92,28.12,High,4
+2025-07-22,Marketing,emp_009,Shira Goldberg,Jasper,per-seat,6,48.51,7.69,Low,8
+2025-07-23,R&D,emp_003,Ariel Cohen,Claude API,per-token,0,52.58,21.32,Medium,7
+2025-07-24,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,435.83,10.69,Low,20
+2025-07-26,R&D,emp_002,Maya Shapiro,GitHub Copilot,per-seat,15,439.56,23.31,High,9
+2025-07-27,Marketing,emp_009,Shira Goldberg,Midjourney,per-seat,20,27.81,4.49,Low,5
+2025-08-01,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,358.73,27.63,High,4
+2025-08-01,Ops,emp_023,Dor Kagan,Zapier AI,per-operation,0,274.60,172.37,Medium,3
+2025-08-01,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,427.76,10.58,Low,52
+2025-08-02,Marketing,emp_009,Shira Goldberg,ChatGPT Plus,per-seat,12,22.13,7.08,Low,11
+2025-08-02,Marketing,emp_010,Omer Peretz,Canva Magic Studio,per-seat,8,19.46,3.97,Low,13
+2025-08-03,R&D,emp_001,Lior Ben-David,Cursor,per-seat,10,354.20,27.39,High,14
+2025-08-03,R&D,emp_004,Noa Friedman,ChatGPT Plus,per-seat,12,17.57,7.40,Low,10
+2025-08-03,R&D,emp_005,Eitan Levy,Gemini API,per-token,0,11.10,19.66,Medium,12
+2025-08-03,Marketing,emp_013,Michal Dayan,Canva Magic Studio,per-seat,8,14.59,3.49,Low,13
+2025-08-03,Customer Support,emp_018,Hila Friedman,Zendesk AI,per-resolution,0,963.53,240.10,Medium,6
+2025-08-03,Ops,emp_021,Nir Hazan,Claude API,per-token,0,50.82,25.17,High,13
+2025-08-04,R&D,emp_003,Ariel Cohen,Cursor,per-seat,10,282.31,37.43,High,10
+2025-08-04,R&D,emp_005,Eitan Levy,Cursor,per-seat,10,325.74,35.07,High,11
+2025-08-04,Marketing,emp_012,Ben Avraham,ChatGPT Plus,per-seat,12,22.33,5.04,Medium,12
+2025-08-04,Customer Support,emp_014,Amir Cohen,Intercom Fin,per-resolution,0,1057.25,313.49,High,8
+2025-08-04,Customer Support,emp_019,Gal Schwartz,Claude API,per-token,0,42.48,20.55,High,4
+2025-08-04,Customer Support,emp_019,Gal Schwartz,ChatGPT Plus,per-seat,12,17.08,6.40,Medium,13
+2025-08-05,Customer Support,emp_017,Ron Israeli,Intercom Fin,per-resolution,0,1227.34,307.40,High,6
+2025-08-05,Ops,emp_020,Itay Berkowitz,Zapier AI,per-operation,0,250.63,160.97,High,15
+2025-08-05,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,27.94,0.87,Low,30
+2025-08-06,R&D,emp_002,Maya Shapiro,Gemini API,per-token,0,11.54,21.23,High,11
+2025-08-06,R&D,emp_004,Noa Friedman,GitHub Copilot,per-seat,15,421.85,23.96,Medium,10
+2025-08-06,R&D,emp_008,Tal Rosen,ChatGPT Plus,per-seat,12,22.97,5.32,Medium,5
+2025-08-06,Marketing,emp_013,Michal Dayan,Midjourney,per-seat,20,33.04,5.66,Low,11
+2025-08-06,Customer Support,emp_015,Tamar Levi,Intercom Fin,per-resolution,0,1187.10,389.30,Medium,5
+2025-08-06,Ops,emp_020,Itay Berkowitz,Notion AI,per-seat,25,7.77,14.83,Low,5
+2025-08-06,Ops,emp_020,Itay Berkowitz,Otter.ai,per-seat,10,7.00,5.92,Low,9
+2025-08-07,R&D,emp_002,Maya Shapiro,Claude API,per-token,0,40.89,29.78,High,7
+2025-08-07,Customer Support,emp_015,Tamar Levi,Zendesk AI,per-resolution,0,780.44,161.63,Medium,9
+2025-08-07,Customer Support,emp_016,Yael Barak,Zendesk AI,per-resolution,0,950.67,209.03,Medium,13
+2025-08-07,Customer Support,emp_017,Ron Israeli,Zendesk AI,per-resolution,0,863.20,219.79,Medium,9
+2025-08-07,Ops,emp_023,Dor Kagan,Notion AI,per-seat,25,7.81,14.59,Low,11
+2025-08-08,R&D,emp_001,Lior Ben-David,ChatGPT Plus,per-seat,12,22.78,5.41,Low,9
+2025-08-08,R&D,emp_005,Eitan Levy,ChatGPT Plus,per-seat,12,18.10,7.40,Low,9
+2025-08-08,Marketing,emp_010,Omer Peretz,Jasper,per-seat,6,44.87,8.27,Low,8
+2025-08-08,Customer Support,emp_016,Yael Barak,ChatGPT Plus,per-seat,12,21.95,5.09,Low,12
+2025-08-08,Ops,emp_023,Dor Kagan,Claude API,per-token,0,40.21,31.25,High,11
+2025-08-09,R&D,emp_001,Lior Ben-David,GitHub Copilot,per-seat,15,412.07,29.69,Medium,11
+2025-08-09,Marketing,emp_009,Shira Goldberg,Jasper,per-seat,6,51.99,9.65,Low,8
+2025-08-09,Marketing,emp_011,Rachel Stern,Canva Magic Studio,per-seat,8,16.85,4.85,Low,5
+2025-08-09,Customer Support,emp_018,Hila Friedman,ChatGPT Plus,per-seat,12,23.36,6.70,Low,11
+2025-08-10,R&D,emp_003,Ariel Cohen,Gemini API,per-token,0,13.27,17.70,High,11
+2025-08-10,R&D,emp_006,Dana Katz,Claude API,per-token,0,48.46,20.92,Medium,5
+2025-08-10,R&D,emp_007,Yoav Mizrahi,GitHub Copilot,per-seat,15,345.53,34.86,Medium,15
+2025-08-10,R&D,emp_007,Yoav Mizrahi,Claude API,per-token,0,42.83,30.26,High,3
+2025-08-10,Marketing,emp_009,Shira Goldberg,Midjourney,per-seat,20,35.78,6.07,Low,10
+2025-08-10,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,32.17,5.62,Low,12
+2025-08-10,Marketing,emp_012,Ben Avraham,Copy.ai,per-seat,5,33.85,7.22,Low,11
+2025-08-10,Marketing,emp_012,Ben Avraham,Jasper,per-seat,6,44.28,9.63,Medium,8
+2025-08-10,Marketing,emp_013,Michal Dayan,Jasper,per-seat,6,45.64,10.06,Medium,14
+2025-08-11,R&D,emp_002,Maya Shapiro,GitHub Copilot,per-seat,15,450.12,26.26,Medium,4
+2025-08-11,Marketing,emp_010,Omer Peretz,Copy.ai,per-seat,5,35.60,4.85,Low,9
+2025-08-11,R&D,emp_003,Ariel Cohen,Gemini API,per-token,0,5.47,99.03,High,11
+2025-08-12,R&D,emp_003,Ariel Cohen,Claude API,per-token,0,43.47,22.10,High,6
+2025-08-12,Ops,emp_021,Nir Hazan,Zapier AI,per-operation,0,295.12,141.21,Medium,3
+2025-08-13,R&D,emp_006,Dana Katz,ChatGPT Plus,per-seat,12,22.74,6.99,Low,5
+2025-08-13,Customer Support,emp_014,Amir Cohen,ChatGPT Plus,per-seat,12,18.76,7.34,Low,14
+2025-08-13,Ops,emp_022,Limor Ashkenazi,Notion AI,per-seat,25,8.85,14.94,Low,6
+2025-08-13,Ops,emp_022,Limor Ashkenazi,Otter.ai,per-seat,10,6.87,5.41,Low,11
+2025-08-13,Customer Support,emp_015,Tamar Levi,Intercom Fin,per-resolution,0,1600.28,396.71,Medium,7
+2025-08-14,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,30.06,0.89,Low,25
+2025-08-15,R&D,emp_002,Maya Shapiro,Claude API,per-token,0,45.02,29.90,High,13
+2025-08-16,R&D,emp_002,Maya Shapiro,GitHub Copilot,per-seat,15,408.58,22.98,Medium,5
+2025-08-16,R&D,emp_005,Eitan Levy,Cursor,per-seat,10,277.39,39.82,High,6
+2025-08-17,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,459.37,10.87,Low,44
+2025-08-18,R&D,emp_001,Lior Ben-David,Cursor,per-seat,10,314.51,32.28,High,5
+2025-08-18,R&D,emp_002,Maya Shapiro,Gemini API,per-token,0,12.67,19.43,High,10
+2025-08-18,Marketing,emp_009,Shira Goldberg,ChatGPT Plus,per-seat,12,18.11,5.22,Low,3
+2025-08-19,R&D,emp_005,Eitan Levy,ChatGPT Plus,per-seat,12,18.37,7.10,Low,4
+2025-08-19,Customer Support,emp_017,Ron Israeli,Intercom Fin,per-resolution,0,1494.76,346.62,Medium,4
+2025-08-21,R&D,emp_001,Lior Ben-David,ChatGPT Plus,per-seat,12,18.30,5.36,Low,14
+2025-08-21,Marketing,emp_009,Shira Goldberg,Jasper,per-seat,6,42.83,10.34,Medium,6
+2025-08-21,Customer Support,emp_014,Amir Cohen,Intercom Fin,per-resolution,0,1363.84,350.69,Medium,4
+2025-08-22,R&D,emp_001,Lior Ben-David,GitHub Copilot,per-seat,15,428.76,27.99,Medium,13
+2025-08-23,R&D,emp_008,Tal Rosen,ChatGPT Plus,per-seat,12,19.85,1.76,Low,27
+2025-08-25,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,424.12,12.74,Low,16
+2025-08-26,R&D,emp_003,Ariel Cohen,Claude API,per-token,0,43.29,25.18,Medium,14
+2025-08-27,R&D,emp_003,Ariel Cohen,Cursor,per-seat,10,303.48,39.33,High,7
+2025-08-27,Customer Support,emp_019,Gal Schwartz,Claude API,per-token,0,357.51,6.86,Low,66
+2025-09-01,R&D,emp_002,Maya Shapiro,GitHub Copilot,per-seat,15,365.80,29.40,Medium,10
+2025-09-01,R&D,emp_004,Noa Friedman,GitHub Copilot,per-seat,15,453.22,31.22,High,10
+2025-09-01,Marketing,emp_010,Omer Peretz,Copy.ai,per-seat,5,36.65,7.21,Medium,8
+2025-09-01,Marketing,emp_012,Ben Avraham,Copy.ai,per-seat,5,31.15,5.25,Medium,15
+2025-09-02,R&D,emp_007,Yoav Mizrahi,GitHub Copilot,per-seat,15,340.31,29.36,Medium,5
+2025-09-03,Ops,emp_023,Dor Kagan,Zapier AI,per-operation,0,297.73,138.94,Medium,14
+2025-09-03,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,460.18,10.21,Low,36
+2025-09-03,Marketing,emp_012,Ben Avraham,ChatGPT Plus,per-seat,12,68.30,2.95,Low,14
+2025-09-04,R&D,emp_002,Maya Shapiro,Claude API,per-token,0,46.02,29.93,High,11
+2025-09-04,R&D,emp_005,Eitan Levy,Gemini API,per-token,0,12.63,21.72,High,15
+2025-09-04,Marketing,emp_012,Ben Avraham,ChatGPT Plus,per-seat,12,22.39,5.21,Low,3
+2025-09-04,Customer Support,emp_015,Tamar Levi,Intercom Fin,per-resolution,0,923.20,292.35,Medium,15
+2025-09-04,Customer Support,emp_017,Ron Israeli,Intercom Fin,per-resolution,0,1160.04,303.98,Medium,7
+2025-09-05,R&D,emp_003,Ariel Cohen,Claude API,per-token,0,50.60,20.23,High,15
+2025-09-05,Customer Support,emp_018,Hila Friedman,Zendesk AI,per-resolution,0,946.70,198.98,Medium,7
+2025-09-05,Ops,emp_020,Itay Berkowitz,Notion AI,per-seat,25,9.16,10.63,Low,8
+2025-09-06,R&D,emp_001,Lior Ben-David,ChatGPT Plus,per-seat,12,23.82,6.62,Low,4
+2025-09-06,R&D,emp_008,Tal Rosen,ChatGPT Plus,per-seat,12,20.33,7.17,Low,4
+2025-09-06,Marketing,emp_009,Shira Goldberg,Jasper,per-seat,6,57.06,7.32,Medium,6
+2025-09-06,Marketing,emp_012,Ben Avraham,Jasper,per-seat,6,48.65,11.07,Medium,10
+2025-09-06,Marketing,emp_013,Michal Dayan,Midjourney,per-seat,20,32.57,4.97,Low,3
+2025-09-06,Customer Support,emp_015,Tamar Levi,Zendesk AI,per-resolution,0,758.83,187.38,Medium,15
+2025-09-06,Customer Support,emp_016,Yael Barak,Zendesk AI,per-resolution,0,897.40,198.72,Medium,7
+2025-09-06,Customer Support,emp_018,Hila Friedman,ChatGPT Plus,per-seat,12,23.39,5.09,Medium,10
+2025-09-07,R&D,emp_002,Maya Shapiro,Gemini API,per-token,0,10.87,19.75,High,7
+2025-09-07,R&D,emp_007,Yoav Mizrahi,Claude API,per-token,0,44.36,21.11,High,13
+2025-09-07,Ops,emp_022,Limor Ashkenazi,Notion AI,per-seat,25,9.31,13.18,Medium,7
+2025-09-07,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,464.05,9.31,Low,24
+2025-09-07,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,435.83,9.92,Low,44
+2025-09-08,Marketing,emp_013,Michal Dayan,Jasper,per-seat,6,57.26,8.18,Medium,10
+2025-09-08,Customer Support,emp_014,Amir Cohen,ChatGPT Plus,per-seat,12,18.25,5.21,Low,12
+2025-09-08,Ops,emp_020,Itay Berkowitz,Otter.ai,per-seat,10,9.57,7.01,Low,12
+2025-09-08,Ops,emp_021,Nir Hazan,Claude API,per-token,0,48.62,24.90,High,13
+2025-09-09,R&D,emp_003,Ariel Cohen,Cursor,per-seat,10,344.43,38.00,High,15
+2025-09-09,Marketing,emp_013,Michal Dayan,Canva Magic Studio,per-seat,8,18.48,3.52,Low,12
+2025-09-09,Customer Support,emp_014,Amir Cohen,Intercom Fin,per-resolution,0,989.97,321.53,Medium,7
+2025-09-09,Customer Support,emp_017,Ron Israeli,Zendesk AI,per-resolution,0,856.59,226.05,Medium,11
+2025-09-09,Customer Support,emp_019,Gal Schwartz,Claude API,per-token,0,42.75,27.33,Medium,4
+2025-09-09,Ops,emp_021,Nir Hazan,Zapier AI,per-operation,0,265.15,171.23,Medium,15
+2025-09-09,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,32.73,0.61,Low,20
+2025-09-10,R&D,emp_004,Noa Friedman,ChatGPT Plus,per-seat,12,23.02,6.56,Low,7
+2025-09-10,Marketing,emp_010,Omer Peretz,Jasper,per-seat,6,55.42,7.99,Medium,12
+2025-09-10,Customer Support,emp_016,Yael Barak,ChatGPT Plus,per-seat,12,18.07,6.23,Medium,8
+2025-09-10,Ops,emp_020,Itay Berkowitz,Zapier AI,per-operation,0,289.97,145.40,Medium,15
+2025-09-11,R&D,emp_003,Ariel Cohen,Gemini API,per-token,0,10.59,26.73,High,11
+2025-09-12,R&D,emp_001,Lior Ben-David,GitHub Copilot,per-seat,15,356.91,30.27,High,11
+2025-09-12,R&D,emp_005,Eitan Levy,ChatGPT Plus,per-seat,12,19.35,5.38,Low,11
+2025-09-12,R&D,emp_006,Dana Katz,ChatGPT Plus,per-seat,12,20.41,6.22,Low,10
+2025-09-12,R&D,emp_006,Dana Katz,Claude API,per-token,0,43.91,29.62,Medium,11
+2025-09-12,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,445.79,27.84,Medium,11
+2025-09-12,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,35.58,4.72,Low,4
+2025-09-12,Customer Support,emp_019,Gal Schwartz,ChatGPT Plus,per-seat,12,20.24,6.40,Low,4
+2025-09-12,Ops,emp_022,Limor Ashkenazi,Otter.ai,per-seat,10,7.96,4.93,Low,8
+2025-09-12,Ops,emp_023,Dor Kagan,Notion AI,per-seat,25,8.44,12.27,Medium,13
+2025-09-13,R&D,emp_001,Lior Ben-David,Cursor,per-seat,10,259.87,35.18,High,8
+2025-09-13,R&D,emp_005,Eitan Levy,Cursor,per-seat,10,342.11,26.21,High,9
+2025-09-13,Marketing,emp_009,Shira Goldberg,Midjourney,per-seat,20,34.45,4.44,Low,6
+2025-09-13,Marketing,emp_010,Omer Peretz,Canva Magic Studio,per-seat,8,17.48,3.23,Low,5
+2025-09-13,Marketing,emp_011,Rachel Stern,Canva Magic Studio,per-seat,8,18.34,3.36,Low,5
+2025-09-13,Ops,emp_023,Dor Kagan,Claude API,per-token,0,45.32,27.87,High,4
+2025-09-13,Customer Support,emp_015,Tamar Levi,Intercom Fin,per-resolution,0,1521.83,336.29,Medium,12
+2025-09-14,Marketing,emp_009,Shira Goldberg,ChatGPT Plus,per-seat,12,23.17,6.64,Low,4
+2025-09-14,R&D,emp_003,Ariel Cohen,Gemini API,per-token,0,7.14,106.34,High,4
+2025-09-15,Marketing,emp_009,Shira Goldberg,ChatGPT Plus,per-seat,12,54.44,3.74,Low,14
+2025-09-15,Marketing,emp_012,Ben Avraham,ChatGPT Plus,per-seat,12,56.04,3.55,Low,30
+2025-09-15,Customer Support,emp_017,Ron Israeli,Intercom Fin,per-resolution,0,1689.21,479.51,Medium,6
+2025-09-16,R&D,emp_002,Maya Shapiro,Claude API,per-token,0,47.06,29.90,High,5
+2025-09-16,R&D,emp_005,Eitan Levy,Gemini API,per-token,0,12.84,27.08,High,6
+2025-09-16,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,32.47,0.76,Low,35
+2025-09-16,Customer Support,emp_014,Amir Cohen,Intercom Fin,per-resolution,0,1521.69,333.24,Medium,12
+2025-09-17,R&D,emp_001,Lior Ben-David,Cursor,per-seat,10,357.45,38.19,High,9
+2025-09-17,R&D,emp_002,Maya Shapiro,GitHub Copilot,per-seat,15,389.45,23.86,High,9
+2025-09-17,Marketing,emp_009,Shira Goldberg,Jasper,per-seat,6,46.97,9.01,Medium,8
+2025-09-17,Marketing,emp_009,Shira Goldberg,ChatGPT Plus,per-seat,12,22.01,7.21,Low,11
+2025-09-17,Marketing,emp_009,Shira Goldberg,ChatGPT Plus,per-seat,12,65.18,3.82,Low,30
+2025-09-17,Marketing,emp_012,Ben Avraham,ChatGPT Plus,per-seat,12,65.69,4.46,Low,30
+2025-09-18,Marketing,emp_009,Shira Goldberg,ChatGPT Plus,per-seat,12,68.03,4.01,Low,20
+2025-09-19,Customer Support,emp_015,Tamar Levi,Intercom Fin,per-resolution,0,1131.94,358.45,Medium,14
+2025-09-20,R&D,emp_002,Maya Shapiro,Gemini API,per-token,0,13.61,24.39,High,13
+2025-09-21,R&D,emp_003,Ariel Cohen,Claude API,per-token,0,51.26,29.98,High,10
+2025-09-21,R&D,emp_005,Eitan Levy,Cursor,per-seat,10,332.55,36.82,High,8
+2025-09-24,Marketing,emp_012,Ben Avraham,ChatGPT Plus,per-seat,12,56.87,4.28,Low,14
+2025-09-25,R&D,emp_001,Lior Ben-David,ChatGPT Plus,per-seat,12,20.83,5.95,Medium,13
+2025-09-26,R&D,emp_008,Tal Rosen,ChatGPT Plus,per-seat,12,20.89,2.05,Low,27
+2025-09-26,Marketing,emp_009,Shira Goldberg,ChatGPT Plus,per-seat,12,60.49,4.40,Low,26
+2025-09-28,Customer Support,emp_019,Gal Schwartz,Claude API,per-token,0,98.01,6.04,Low,24
+2025-10-01,R&D,emp_002,Maya Shapiro,Gemini API,per-token,0,13.63,17.91,High,8
+2025-10-01,R&D,emp_007,Yoav Mizrahi,GitHub Copilot,per-seat,15,364.33,30.22,High,8
+2025-10-01,Marketing,emp_013,Michal Dayan,Canva Magic Studio,per-seat,8,17.20,4.36,Low,8
+2025-10-02,R&D,emp_002,Maya Shapiro,GitHub Copilot,per-seat,15,436.35,28.88,High,13
+2025-10-02,Customer Support,emp_019,Gal Schwartz,Claude API,per-token,0,38.40,21.35,Medium,10
+2025-10-02,R&D,emp_007,Yoav Mizrahi,Claude API,per-token,0,140.76,46.20,High,14
+2025-10-03,R&D,emp_001,Lior Ben-David,Cursor,per-seat,10,317.11,30.92,High,11
+2025-10-03,Marketing,emp_013,Michal Dayan,Midjourney,per-seat,20,27.45,5.72,Low,8
+2025-10-03,Customer Support,emp_016,Yael Barak,ChatGPT Plus,per-seat,12,21.06,7.15,Low,3
+2025-10-04,R&D,emp_003,Ariel Cohen,Claude API,per-token,0,52.84,28.81,High,11
+2025-10-04,R&D,emp_008,Tal Rosen,ChatGPT Plus,per-seat,12,17.83,7.20,Medium,13
+2025-10-04,Customer Support,emp_014,Amir Cohen,ChatGPT Plus,per-seat,12,20.75,6.69,Low,14
+2025-10-04,Customer Support,emp_017,Ron Israeli,Intercom Fin,per-resolution,0,1019.12,278.01,Medium,5
+2025-10-04,Ops,emp_023,Dor Kagan,Zapier AI,per-operation,0,260.98,150.33,Medium,5
+2025-10-04,R&D,emp_002,Maya Shapiro,Claude API,per-token,0,144.45,38.10,High,22
+2025-10-05,R&D,emp_001,Lior Ben-David,ChatGPT Plus,per-seat,12,17.59,7.38,Medium,5
+2025-10-05,Marketing,emp_009,Shira Goldberg,Jasper,per-seat,6,56.17,8.12,Low,6
+2025-10-05,Marketing,emp_010,Omer Peretz,Canva Magic Studio,per-seat,8,15.95,3.57,Low,9
+2025-10-05,Marketing,emp_012,Ben Avraham,ChatGPT Plus,per-seat,12,17.43,5.45,Medium,14
+2025-10-05,Marketing,emp_013,Michal Dayan,Jasper,per-seat,6,57.53,7.22,Medium,8
+2025-10-05,Customer Support,emp_016,Yael Barak,Zendesk AI,per-resolution,0,975.43,162.11,Medium,13
+2025-10-05,Customer Support,emp_018,Hila Friedman,Zendesk AI,per-resolution,0,725.27,177.81,Medium,3
+2025-10-05,R&D,emp_003,Ariel Cohen,Claude API,per-token,0,131.99,38.73,High,12
+2025-10-06,Marketing,emp_009,Shira Goldberg,ChatGPT Plus,per-seat,12,19.89,6.22,Low,15
+2025-10-06,Marketing,emp_010,Omer Peretz,Jasper,per-seat,6,42.31,8.32,Medium,9
+2025-10-06,Marketing,emp_010,Omer Peretz,Copy.ai,per-seat,5,34.34,7.22,Medium,13
+2025-10-06,Ops,emp_021,Nir Hazan,Zapier AI,per-operation,0,266.58,197.50,Medium,9
+2025-10-07,R&D,emp_005,Eitan Levy,Gemini API,per-token,0,12.34,18.70,Medium,5
+2025-10-07,R&D,emp_006,Dana Katz,ChatGPT Plus,per-seat,12,21.44,5.44,Medium,15
+2025-10-07,R&D,emp_006,Dana Katz,Claude API,per-token,0,50.88,27.07,High,9
+2025-10-07,R&D,emp_007,Yoav Mizrahi,Claude API,per-token,0,45.88,20.38,Medium,15
+2025-10-07,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,455.54,34.92,High,5
+2025-10-07,Customer Support,emp_019,Gal Schwartz,ChatGPT Plus,per-seat,12,17.58,6.29,Low,4
+2025-10-07,Ops,emp_020,Itay Berkowitz,Notion AI,per-seat,25,7.65,13.69,Medium,10
+2025-10-07,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,28.27,0.62,Low,25
+2025-10-07,R&D,emp_006,Dana Katz,Claude API,per-token,0,126.53,46.83,High,28
+2025-10-09,Ops,emp_023,Dor Kagan,Notion AI,per-seat,25,8.13,12.72,Low,6
+2025-10-10,Marketing,emp_011,Rachel Stern,Canva Magic Studio,per-seat,8,19.85,4.50,Low,8
+2025-10-10,Marketing,emp_012,Ben Avraham,Jasper,per-seat,6,53.44,9.72,Medium,10
+2025-10-10,Customer Support,emp_015,Tamar Levi,Zendesk AI,per-resolution,0,929.12,187.90,Medium,4
+2025-10-11,R&D,emp_003,Ariel Cohen,Cursor,per-seat,10,309.76,33.85,High,6
+2025-10-11,R&D,emp_004,Noa Friedman,GitHub Copilot,per-seat,15,360.32,25.93,High,5
+2025-10-11,R&D,emp_004,Noa Friedman,ChatGPT Plus,per-seat,12,17.36,4.98,Medium,14
+2025-10-11,Marketing,emp_012,Ben Avraham,Copy.ai,per-seat,5,38.63,6.65,Low,3
+2025-10-11,Ops,emp_021,Nir Hazan,Claude API,per-token,0,47.57,27.57,High,5
+2025-10-11,Ops,emp_022,Limor Ashkenazi,Notion AI,per-seat,25,9.11,13.79,Low,11
+2025-10-11,R&D,emp_003,Ariel Cohen,Gemini API,per-token,0,6.17,75.67,High,5
+2025-10-11,R&D,emp_002,Maya Shapiro,Claude API,per-token,0,121.92,48.23,High,26
+2025-10-12,R&D,emp_005,Eitan Levy,Cursor,per-seat,10,346.95,28.76,High,4
+2025-10-12,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,29.85,6.11,Low,5
+2025-10-12,Customer Support,emp_018,Hila Friedman,ChatGPT Plus,per-seat,12,21.96,7.25,Low,12
+2025-10-12,Ops,emp_022,Limor Ashkenazi,Otter.ai,per-seat,10,8.52,6.07,Low,12
+2025-10-12,Ops,emp_023,Dor Kagan,Claude API,per-token,0,43.41,26.55,High,7
+2025-10-12,Customer Support,emp_017,Ron Israeli,Intercom Fin,per-resolution,0,1759.07,396.57,Medium,7
+2025-10-13,R&D,emp_001,Lior Ben-David,GitHub Copilot,per-seat,15,404.13,29.52,Medium,8
+2025-10-13,R&D,emp_003,Ariel Cohen,Gemini API,per-token,0,12.38,20.22,Medium,10
+2025-10-13,R&D,emp_005,Eitan Levy,ChatGPT Plus,per-seat,12,23.16,5.36,Low,13
+2025-10-13,Marketing,emp_009,Shira Goldberg,Midjourney,per-seat,20,26.74,4.37,Low,7
+2025-10-13,Customer Support,emp_014,Amir Cohen,Intercom Fin,per-resolution,0,1052.70,366.82,Medium,7
+2025-10-13,Customer Support,emp_015,Tamar Levi,Intercom Fin,per-resolution,0,1233.84,343.13,Medium,12
+2025-10-13,Customer Support,emp_017,Ron Israeli,Zendesk AI,per-resolution,0,802.47,186.40,Medium,5
+2025-10-13,Ops,emp_020,Itay Berkowitz,Zapier AI,per-operation,0,295.60,148.14,Medium,11
+2025-10-13,Ops,emp_020,Itay Berkowitz,Otter.ai,per-seat,10,8.67,5.43,Low,15
+2025-10-13,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,26.70,0.65,Low,65
+2025-10-14,R&D,emp_002,Maya Shapiro,Claude API,per-token,0,46.08,20.84,High,4
+2025-10-15,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,368.50,9.18,Low,16
+2025-10-16,Customer Support,emp_015,Tamar Levi,Intercom Fin,per-resolution,0,1033.14,340.26,Medium,6
+2025-10-16,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,408.91,10.41,Low,48
+2025-10-17,R&D,emp_007,Yoav Mizrahi,Claude API,per-token,0,143.93,48.21,High,22
+2025-10-18,R&D,emp_008,Tal Rosen,ChatGPT Plus,per-seat,12,19.43,1.77,Low,45
+2025-10-20,R&D,emp_005,Eitan Levy,ChatGPT Plus,per-seat,12,23.88,5.29,Low,5
+2025-10-21,Customer Support,emp_015,Tamar Levi,Zendesk AI,per-resolution,0,856.19,199.30,Medium,7
+2025-10-21,Customer Support,emp_014,Amir Cohen,Intercom Fin,per-resolution,0,1526.49,372.33,Medium,13
+2025-10-21,Customer Support,emp_015,Tamar Levi,Intercom Fin,per-resolution,0,1549.23,446.97,Medium,11
+2025-10-23,R&D,emp_003,Ariel Cohen,Gemini API,per-token,0,14.12,25.67,High,5
+2025-10-24,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,463.63,12.05,Low,40
+2025-10-24,R&D,emp_006,Dana Katz,Claude API,per-token,0,117.67,49.93,High,8
+2025-10-25,R&D,emp_002,Maya Shapiro,Gemini API,per-token,0,11.54,20.78,Medium,10
+2025-10-25,R&D,emp_005,Eitan Levy,Gemini API,per-token,0,12.87,25.85,High,13
+2025-10-25,Customer Support,emp_019,Gal Schwartz,Claude API,per-token,0,102.14,6.33,Low,78
+2025-10-25,R&D,emp_003,Ariel Cohen,Claude API,per-token,0,138.33,42.38,High,22
+2025-10-26,R&D,emp_007,Yoav Mizrahi,Claude API,per-token,0,114.51,43.20,High,6
+2025-10-27,R&D,emp_002,Maya Shapiro,Claude API,per-token,0,130.62,33.79,High,26
+2025-10-27,R&D,emp_003,Ariel Cohen,Claude API,per-token,0,150.51,36.94,High,26
+2025-10-27,R&D,emp_006,Dana Katz,Claude API,per-token,0,123.03,38.32,High,22
+2025-11-01,Marketing,emp_009,Shira Goldberg,Midjourney,per-seat,20,29.52,4.40,Low,10
+2025-11-01,Customer Support,emp_016,Yael Barak,ChatGPT Plus,per-seat,12,20.05,6.56,Low,11
+2025-11-01,Ops,emp_023,Dor Kagan,Claude API,per-token,0,46.35,24.67,High,4
+2025-11-02,R&D,emp_003,Ariel Cohen,Cursor,per-seat,10,351.87,31.48,High,3
+2025-11-02,Customer Support,emp_018,Hila Friedman,ChatGPT Plus,per-seat,12,22.78,5.24,Low,10
+2025-11-02,Customer Support,emp_019,Gal Schwartz,Claude API,per-token,0,44.02,26.12,High,3
+2025-11-02,Ops,emp_022,Limor Ashkenazi,Otter.ai,per-seat,10,9.00,6.99,Low,13
+2025-11-02,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,33.66,0.77,Low,45
+2025-11-03,R&D,emp_001,Lior Ben-David,GitHub Copilot,per-seat,15,409.58,30.41,High,3
+2025-11-03,R&D,emp_008,Tal Rosen,ChatGPT Plus,per-seat,12,21.61,6.34,Medium,10
+2025-11-03,Marketing,emp_012,Ben Avraham,Copy.ai,per-seat,5,39.42,6.47,Low,9
+2025-11-03,Marketing,emp_013,Michal Dayan,Canva Magic Studio,per-seat,8,15.48,3.53,Low,11
+2025-11-03,Marketing,emp_013,Michal Dayan,Midjourney,per-seat,20,26.57,6.09,Low,9
+2025-11-03,Customer Support,emp_014,Amir Cohen,ChatGPT Plus,per-seat,12,20.09,5.33,Low,10
+2025-11-04,R&D,emp_002,Maya Shapiro,Gemini API,per-token,0,10.72,20.96,Medium,5
+2025-11-04,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,453.45,30.30,Medium,14
+2025-11-04,Marketing,emp_013,Michal Dayan,Jasper,per-seat,6,55.38,9.02,Medium,10
+2025-11-04,Customer Support,emp_016,Yael Barak,Zendesk AI,per-resolution,0,910.47,174.18,Medium,6
+2025-11-04,Customer Support,emp_018,Hila Friedman,Zendesk AI,per-resolution,0,855.70,221.14,Medium,11
+2025-11-04,Ops,emp_022,Limor Ashkenazi,Notion AI,per-seat,25,9.37,9.68,Medium,4
+2025-11-05,R&D,emp_001,Lior Ben-David,ChatGPT Plus,per-seat,12,17.40,6.55,Low,12
+2025-11-05,R&D,emp_003,Ariel Cohen,Claude API,per-token,0,50.08,29.55,High,9
+2025-11-05,R&D,emp_005,Eitan Levy,Cursor,per-seat,10,304.61,38.57,High,11
+2025-11-05,Marketing,emp_010,Omer Peretz,Jasper,per-seat,6,54.58,10.94,Medium,12
+2025-11-05,Marketing,emp_010,Omer Peretz,Copy.ai,per-seat,5,35.15,4.81,Low,13
+2025-11-05,Marketing,emp_010,Omer Peretz,Canva Magic Studio,per-seat,8,17.93,4.85,Low,14
+2025-11-05,Marketing,emp_012,Ben Avraham,ChatGPT Plus,per-seat,12,23.39,6.22,Low,4
+2025-11-05,Customer Support,emp_017,Ron Israeli,Zendesk AI,per-resolution,0,971.28,244.27,Medium,7
+2025-11-05,Ops,emp_020,Itay Berkowitz,Zapier AI,per-operation,0,246.77,182.32,Medium,14
+2025-11-05,Ops,emp_021,Nir Hazan,Zapier AI,per-operation,0,336.36,172.04,Medium,4
+2025-11-06,R&D,emp_003,Ariel Cohen,Gemini API,per-token,0,13.76,21.64,High,10
+2025-11-06,Customer Support,emp_014,Amir Cohen,Intercom Fin,per-resolution,0,1138.67,397.00,High,8
+2025-11-06,Customer Support,emp_019,Gal Schwartz,ChatGPT Plus,per-seat,12,17.97,5.04,Low,6
+2025-11-06,Ops,emp_020,Itay Berkowitz,Notion AI,per-seat,25,8.93,11.08,Low,8
+2025-11-06,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,394.13,9.04,Low,36
+2025-11-07,R&D,emp_005,Eitan Levy,Gemini API,per-token,0,12.49,17.92,Medium,10
+2025-11-08,R&D,emp_001,Lior Ben-David,Cursor,per-seat,10,351.68,33.28,High,5
+2025-11-08,R&D,emp_002,Maya Shapiro,GitHub Copilot,per-seat,15,391.23,34.81,High,11
+2025-11-08,R&D,emp_007,Yoav Mizrahi,GitHub Copilot,per-seat,15,402.78,31.56,High,5
+2025-11-08,Marketing,emp_009,Shira Goldberg,Jasper,per-seat,6,53.05,9.46,Medium,6
+2025-11-08,Customer Support,emp_017,Ron Israeli,Intercom Fin,per-resolution,0,1185.67,312.41,Medium,11
+2025-11-08,Ops,emp_021,Nir Hazan,Claude API,per-token,0,47.06,30.71,High,13
+2025-11-09,R&D,emp_004,Noa Friedman,ChatGPT Plus,per-seat,12,18.99,5.61,Medium,9
+2025-11-09,R&D,emp_006,Dana Katz,ChatGPT Plus,per-seat,12,19.81,7.17,Medium,8
+2025-11-09,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,27.94,5.78,Low,14
+2025-11-09,Marketing,emp_012,Ben Avraham,Jasper,per-seat,6,48.30,10.40,Medium,4
+2025-11-09,Customer Support,emp_015,Tamar Levi,Intercom Fin,per-resolution,0,924.23,388.45,Medium,9
+2025-11-09,Ops,emp_023,Dor Kagan,Notion AI,per-seat,25,7.97,12.19,Low,6
+2025-11-09,Customer Support,emp_014,Amir Cohen,Intercom Fin,per-resolution,0,1606.47,394.11,Medium,11
+2025-11-10,R&D,emp_006,Dana Katz,Claude API,per-token,0,48.88,21.46,Medium,7
+2025-11-10,Ops,emp_023,Dor Kagan,Zapier AI,per-operation,0,262.81,160.53,Medium,14
+2025-11-10,Customer Support,emp_017,Ron Israeli,Intercom Fin,per-resolution,0,1964.16,456.57,Medium,4
+2025-11-11,Customer Support,emp_015,Tamar Levi,Intercom Fin,per-resolution,0,1904.62,460.05,Medium,12
+2025-11-12,R&D,emp_005,Eitan Levy,ChatGPT Plus,per-seat,12,19.69,7.15,Medium,6
+2025-11-12,R&D,emp_007,Yoav Mizrahi,Claude API,per-token,0,48.75,28.70,Medium,8
+2025-11-12,Marketing,emp_009,Shira Goldberg,ChatGPT Plus,per-seat,12,17.99,6.21,Medium,14
+2025-11-13,Customer Support,emp_015,Tamar Levi,Zendesk AI,per-resolution,0,758.93,232.09,Medium,15
+2025-11-13,R&D,emp_008,Tal Rosen,ChatGPT Plus,per-seat,12,18.71,1.82,Low,45
+2025-11-14,R&D,emp_002,Maya Shapiro,Claude API,per-token,0,51.87,20.59,Medium,4
+2025-11-14,R&D,emp_004,Noa Friedman,GitHub Copilot,per-seat,15,350.43,29.46,High,13
+2025-11-14,Marketing,emp_011,Rachel Stern,Canva Magic Studio,per-seat,8,14.55,4.20,Low,5
+2025-11-14,Ops,emp_020,Itay Berkowitz,Otter.ai,per-seat,10,8.21,6.07,Low,11
+2025-11-16,R&D,emp_003,Ariel Cohen,Gemini API,per-token,0,10.84,24.70,High,14
+2025-11-16,R&D,emp_003,Ariel Cohen,Claude API,per-token,0,48.68,30.91,Medium,11
+2025-11-17,R&D,emp_001,Lior Ben-David,Cursor,per-seat,10,342.55,26.03,High,12
+2025-11-17,R&D,emp_005,Eitan Levy,ChatGPT Plus,per-seat,12,18.29,6.74,Medium,11
+2025-11-20,Customer Support,emp_019,Gal Schwartz,Claude API,per-token,0,132.51,6.47,Low,30
+2025-11-20,R&D,emp_003,Ariel Cohen,Gemini API,per-token,0,6.04,84.17,High,8
+2025-11-21,Marketing,emp_009,Shira Goldberg,Jasper,per-seat,6,51.62,9.82,Medium,5
+2025-11-22,Marketing,emp_009,Shira Goldberg,Midjourney,per-seat,20,35.58,5.52,Low,9
+2025-11-23,R&D,emp_003,Ariel Cohen,Cursor,per-seat,10,306.70,34.07,High,7
+2025-11-23,R&D,emp_005,Eitan Levy,Gemini API,per-token,0,11.68,25.23,High,6
+2025-11-24,R&D,emp_002,Maya Shapiro,Gemini API,per-token,0,12.66,24.52,High,15
+2025-11-25,R&D,emp_002,Maya Shapiro,GitHub Copilot,per-seat,15,465.64,28.56,Medium,10
+2025-11-25,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,393.53,13.76,Low,12
+2025-11-27,Customer Support,emp_015,Tamar Levi,Intercom Fin,per-resolution,0,1147.84,365.09,High,10
+2025-11-27,Customer Support,emp_015,Tamar Levi,Zendesk AI,per-resolution,0,712.47,165.14,Medium,6
+2025-11-27,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,472.16,12.83,Low,20
+2025-11-27,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,27.30,0.66,Low,40
+2025-12-01,Customer Support,emp_014,Amir Cohen,ChatGPT Plus,per-seat,12,23.39,5.87,Medium,6
+2025-12-01,Ops,emp_021,Nir Hazan,Claude API,per-token,0,48.34,24.07,High,9
+2025-12-02,R&D,emp_002,Maya Shapiro,Claude API,per-token,0,49.01,31.16,Medium,15
+2025-12-02,R&D,emp_003,Ariel Cohen,Claude API,per-token,0,45.99,26.91,High,12
+2025-12-02,Marketing,emp_009,Shira Goldberg,Midjourney,per-seat,20,26.02,5.76,Low,12
+2025-12-02,Marketing,emp_011,Rachel Stern,Canva Magic Studio,per-seat,8,19.70,4.51,Low,14
+2025-12-02,Customer Support,emp_018,Hila Friedman,ChatGPT Plus,per-seat,12,22.56,7.34,Medium,6
+2025-12-02,Customer Support,emp_018,Hila Friedman,Zendesk AI,per-resolution,0,733.91,173.27,Medium,6
+2025-12-03,R&D,emp_001,Lior Ben-David,ChatGPT Plus,per-seat,12,22.69,5.80,Low,6
+2025-12-03,R&D,emp_002,Maya Shapiro,Gemini API,per-token,0,13.45,27.25,Medium,14
+2025-12-03,R&D,emp_004,Noa Friedman,ChatGPT Plus,per-seat,12,22.73,5.50,Medium,5
+2025-12-03,Marketing,emp_009,Shira Goldberg,ChatGPT Plus,per-seat,12,17.94,7.32,Medium,13
+2025-12-03,Ops,emp_020,Itay Berkowitz,Zapier AI,per-operation,0,297.93,150.90,Medium,5
+2025-12-04,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,368.07,32.01,High,5
+2025-12-04,Customer Support,emp_017,Ron Israeli,Zendesk AI,per-resolution,0,915.00,223.27,Medium,11
+2025-12-04,Ops,emp_023,Dor Kagan,Notion AI,per-seat,25,8.24,14.27,Low,11
+2025-12-04,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,422.35,11.38,Low,52
+2025-12-05,R&D,emp_002,Maya Shapiro,GitHub Copilot,per-seat,15,431.45,28.60,High,10
+2025-12-05,R&D,emp_006,Dana Katz,Claude API,per-token,0,47.76,28.27,Medium,9
+2025-12-05,R&D,emp_007,Yoav Mizrahi,GitHub Copilot,per-seat,15,360.87,25.31,High,13
+2025-12-05,R&D,emp_008,Tal Rosen,ChatGPT Plus,per-seat,12,22.71,5.15,Low,9
+2025-12-05,Marketing,emp_009,Shira Goldberg,Jasper,per-seat,6,48.52,8.05,Medium,12
+2025-12-05,Marketing,emp_013,Michal Dayan,Midjourney,per-seat,20,35.38,5.78,Low,4
+2025-12-06,R&D,emp_001,Lior Ben-David,GitHub Copilot,per-seat,15,415.28,26.81,Medium,8
+2025-12-06,Marketing,emp_013,Michal Dayan,Jasper,per-seat,6,49.71,8.41,Medium,13
+2025-12-06,Customer Support,emp_016,Yael Barak,ChatGPT Plus,per-seat,12,19.53,5.58,Medium,7
+2025-12-06,Ops,emp_022,Limor Ashkenazi,Otter.ai,per-seat,10,7.72,5.69,Low,11
+2025-12-07,Customer Support,emp_015,Tamar Levi,Zendesk AI,per-resolution,0,842.28,191.13,Medium,13
+2025-12-08,R&D,emp_004,Noa Friedman,GitHub Copilot,per-seat,15,473.75,32.94,Medium,4
+2025-12-08,R&D,emp_005,Eitan Levy,ChatGPT Plus,per-seat,12,19.24,7.28,Low,10
+2025-12-09,Marketing,emp_010,Omer Peretz,Canva Magic Studio,per-seat,8,14.88,3.44,Low,8
+2025-12-09,Marketing,emp_013,Michal Dayan,Canva Magic Studio,per-seat,8,17.83,4.32,Low,12
+2025-12-09,Customer Support,emp_014,Amir Cohen,Intercom Fin,per-resolution,0,1249.33,324.27,Medium,11
+2025-12-09,Ops,emp_022,Limor Ashkenazi,Notion AI,per-seat,25,7.60,11.71,Medium,7
+2025-12-09,R&D,emp_003,Ariel Cohen,Gemini API,per-token,0,5.80,109.14,High,12
+2025-12-10,R&D,emp_003,Ariel Cohen,Gemini API,per-token,0,14.29,23.98,High,14
+2025-12-10,R&D,emp_003,Ariel Cohen,Cursor,per-seat,10,330.90,38.94,High,14
+2025-12-10,Customer Support,emp_015,Tamar Levi,Intercom Fin,per-resolution,0,1142.55,272.50,Medium,11
+2025-12-10,Customer Support,emp_019,Gal Schwartz,Claude API,per-token,0,100.42,5.59,Low,60
+2025-12-11,R&D,emp_005,Eitan Levy,Gemini API,per-token,0,13.89,22.92,High,8
+2025-12-11,R&D,emp_007,Yoav Mizrahi,Claude API,per-token,0,49.13,23.49,High,5
+2025-12-11,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,29.66,6.09,Low,12
+2025-12-11,Marketing,emp_012,Ben Avraham,Copy.ai,per-seat,5,38.33,6.87,Medium,11
+2025-12-11,Marketing,emp_012,Ben Avraham,ChatGPT Plus,per-seat,12,20.30,5.89,Low,8
+2025-12-11,Customer Support,emp_016,Yael Barak,Zendesk AI,per-resolution,0,922.04,189.99,Medium,11
+2025-12-11,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,27.60,0.68,Low,25
+2025-12-12,R&D,emp_001,Lior Ben-David,Cursor,per-seat,10,309.34,36.95,High,13
+2025-12-12,R&D,emp_005,Eitan Levy,Cursor,per-seat,10,312.47,34.95,High,4
+2025-12-12,R&D,emp_006,Dana Katz,ChatGPT Plus,per-seat,12,23.31,7.03,Low,13
+2025-12-12,Marketing,emp_010,Omer Peretz,Jasper,per-seat,6,58.19,10.69,Medium,6
+2025-12-12,Marketing,emp_010,Omer Peretz,Copy.ai,per-seat,5,39.39,5.75,Low,11
+2025-12-12,Ops,emp_020,Itay Berkowitz,Otter.ai,per-seat,10,9.42,6.89,Low,14
+2025-12-12,Ops,emp_021,Nir Hazan,Zapier AI,per-operation,0,295.89,131.01,High,5
+2025-12-12,Ops,emp_023,Dor Kagan,Claude API,per-token,0,52.83,29.69,Medium,13
+2025-12-13,Marketing,emp_012,Ben Avraham,Jasper,per-seat,6,55.43,10.26,Medium,6
+2025-12-13,Customer Support,emp_017,Ron Israeli,Intercom Fin,per-resolution,0,1062.07,398.08,Medium,12
+2025-12-13,Ops,emp_020,Itay Berkowitz,Notion AI,per-seat,25,9.11,12.65,Low,8
+2025-12-13,R&D,emp_008,Tal Rosen,ChatGPT Plus,per-seat,12,18.94,2.08,Low,15
+2025-12-14,Customer Support,emp_019,Gal Schwartz,Claude API,per-token,0,44.78,22.11,High,15
+2025-12-14,Customer Support,emp_019,Gal Schwartz,ChatGPT Plus,per-seat,12,21.15,5.50,Low,13
+2025-12-14,Ops,emp_023,Dor Kagan,Zapier AI,per-operation,0,262.58,173.28,High,11
+2025-12-14,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,409.39,10.23,Low,48
+2025-12-16,R&D,emp_001,Lior Ben-David,ChatGPT Plus,per-seat,12,21.15,6.27,Medium,11
+2025-12-17,R&D,emp_001,Lior Ben-David,GitHub Copilot,per-seat,15,441.19,32.09,Medium,9
+2025-12-18,R&D,emp_003,Ariel Cohen,Gemini API,per-token,0,13.45,26.28,High,11
+2025-12-19,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,26.50,0.87,Low,20
+2025-12-20,R&D,emp_001,Lior Ben-David,Cursor,per-seat,10,279.96,32.27,High,11
+2025-12-21,R&D,emp_002,Maya Shapiro,GitHub Copilot,per-seat,15,404.45,22.74,Medium,11
+2025-12-22,Marketing,emp_009,Shira Goldberg,Midjourney,per-seat,20,33.71,4.80,Low,14
+2025-12-23,Marketing,emp_009,Shira Goldberg,Jasper,per-seat,6,48.99,8.11,Medium,5
+2025-12-24,R&D,emp_003,Ariel Cohen,Claude API,per-token,0,42.70,23.02,High,9
+2025-12-24,R&D,emp_005,Eitan Levy,Cursor,per-seat,10,348.98,31.06,High,15
+2025-12-25,Customer Support,emp_015,Tamar Levi,Intercom Fin,per-resolution,0,1016.22,374.97,Medium,10
+2025-12-25,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,463.88,10.39,Low,56
+2025-12-27,Customer Support,emp_015,Tamar Levi,Zendesk AI,per-resolution,0,970.95,219.58,Medium,6
+2026-01-02,R&D,emp_001,Lior Ben-David,ChatGPT Plus,per-seat,12,20.92,7.44,Medium,13
+2026-01-02,R&D,emp_003,Ariel Cohen,Gemini API,per-token,0,12.80,17.97,Medium,14
+2026-01-02,R&D,emp_004,Noa Friedman,ChatGPT Plus,per-seat,12,17.05,5.79,Medium,5
+2026-01-02,R&D,emp_007,Yoav Mizrahi,GitHub Copilot,per-seat,15,446.91,28.90,High,8
+2026-01-02,Marketing,emp_009,Shira Goldberg,ChatGPT Plus,per-seat,12,17.83,5.07,Low,11
+2026-01-02,Marketing,emp_012,Ben Avraham,Jasper,per-seat,6,54.77,10.44,Medium,5
+2026-01-02,Customer Support,emp_019,Gal Schwartz,ChatGPT Plus,per-seat,12,19.25,6.41,Low,8
+2026-01-02,Ops,emp_021,Nir Hazan,Claude API,per-token,0,52.99,21.07,High,4
+2026-01-02,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,35.07,0.84,Low,55
+2026-01-03,R&D,emp_005,Eitan Levy,ChatGPT Plus,per-seat,12,17.94,5.22,Medium,13
+2026-01-03,Customer Support,emp_014,Amir Cohen,ChatGPT Plus,per-seat,12,18.52,7.47,Low,6
+2026-01-03,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,401.82,9.41,Low,12
+2026-01-04,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,372.21,23.43,High,6
+2026-01-04,Marketing,emp_010,Omer Peretz,Canva Magic Studio,per-seat,8,17.21,4.23,Low,4
+2026-01-04,Marketing,emp_012,Ben Avraham,ChatGPT Plus,per-seat,12,19.58,5.14,Medium,6
+2026-01-04,Marketing,emp_013,Michal Dayan,Jasper,per-seat,6,57.53,10.93,Low,7
+2026-01-05,R&D,emp_001,Lior Ben-David,GitHub Copilot,per-seat,15,396.59,26.72,Medium,5
+2026-01-05,R&D,emp_002,Maya Shapiro,Claude API,per-token,0,52.12,23.86,High,9
+2026-01-05,R&D,emp_008,Tal Rosen,ChatGPT Plus,per-seat,12,20.35,6.85,Low,10
+2026-01-05,Marketing,emp_013,Michal Dayan,Canva Magic Studio,per-seat,8,20.26,4.25,Low,5
+2026-01-05,Customer Support,emp_015,Tamar Levi,Zendesk AI,per-resolution,0,838.93,223.84,Medium,4
+2026-01-05,Ops,emp_020,Itay Berkowitz,Notion AI,per-seat,25,8.30,13.27,Low,5
+2026-01-06,R&D,emp_006,Dana Katz,Claude API,per-token,0,43.09,25.45,High,9
+2026-01-06,Marketing,emp_009,Shira Goldberg,Midjourney,per-seat,20,35.12,4.22,Low,15
+2026-01-06,Marketing,emp_009,Shira Goldberg,Jasper,per-seat,6,57.31,7.46,Medium,11
+2026-01-06,Ops,emp_023,Dor Kagan,Notion AI,per-seat,25,9.14,11.21,Medium,8
+2026-01-07,Marketing,emp_010,Omer Peretz,Jasper,per-seat,6,55.85,8.69,Low,7
+2026-01-07,Marketing,emp_013,Michal Dayan,Midjourney,per-seat,20,28.84,4.15,Low,12
+2026-01-07,Ops,emp_022,Limor Ashkenazi,Otter.ai,per-seat,10,6.99,6.27,Low,7
+2026-01-08,R&D,emp_006,Dana Katz,ChatGPT Plus,per-seat,12,18.20,5.02,Low,12
+2026-01-08,R&D,emp_007,Yoav Mizrahi,Claude API,per-token,0,45.23,24.48,Medium,5
+2026-01-08,Customer Support,emp_014,Amir Cohen,Intercom Fin,per-resolution,0,915.27,279.47,Medium,11
+2026-01-08,Customer Support,emp_015,Tamar Levi,Intercom Fin,per-resolution,0,1188.11,344.29,High,10
+2026-01-08,Customer Support,emp_016,Yael Barak,Zendesk AI,per-resolution,0,703.46,195.94,Medium,13
+2026-01-08,Customer Support,emp_017,Ron Israeli,Intercom Fin,per-resolution,0,893.47,392.93,Medium,11
+2026-01-08,Customer Support,emp_018,Hila Friedman,Zendesk AI,per-resolution,0,921.76,190.47,Medium,8
+2026-01-08,Customer Support,emp_019,Gal Schwartz,Claude API,per-token,0,98.30,7.23,Low,48
+2026-01-09,R&D,emp_001,Lior Ben-David,Cursor,per-seat,10,355.42,31.61,High,12
+2026-01-09,R&D,emp_002,Maya Shapiro,Gemini API,per-token,0,11.08,26.20,High,9
+2026-01-09,Ops,emp_020,Itay Berkowitz,Otter.ai,per-seat,10,9.05,5.96,Low,10
+2026-01-10,R&D,emp_002,Maya Shapiro,GitHub Copilot,per-seat,15,421.72,29.82,Medium,10
+2026-01-10,R&D,emp_003,Ariel Cohen,Cursor,per-seat,10,268.73,35.60,High,11
+2026-01-10,Marketing,emp_012,Ben Avraham,Copy.ai,per-seat,5,33.21,5.40,Low,9
+2026-01-11,R&D,emp_005,Eitan Levy,Gemini API,per-token,0,11.69,21.43,Medium,14
+2026-01-11,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,31.84,4.32,Low,14
+2026-01-11,Customer Support,emp_016,Yael Barak,ChatGPT Plus,per-seat,12,17.50,6.31,Low,13
+2026-01-11,Ops,emp_020,Itay Berkowitz,Zapier AI,per-operation,0,302.31,171.09,High,11
+2026-01-11,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,464.25,9.54,Low,16
+2026-01-12,R&D,emp_003,Ariel Cohen,Claude API,per-token,0,46.28,24.98,Medium,5
+2026-01-12,R&D,emp_004,Noa Friedman,GitHub Copilot,per-seat,15,472.63,31.71,High,6
+2026-01-12,Marketing,emp_011,Rachel Stern,Canva Magic Studio,per-seat,8,17.23,4.93,Low,12
+2026-01-12,Customer Support,emp_017,Ron Israeli,Zendesk AI,per-resolution,0,811.02,199.68,Medium,5
+2026-01-12,Customer Support,emp_018,Hila Friedman,ChatGPT Plus,per-seat,12,17.53,5.11,Medium,14
+2026-01-12,Customer Support,emp_019,Gal Schwartz,Claude API,per-token,0,41.06,24.65,Medium,9
+2026-01-12,Ops,emp_021,Nir Hazan,Zapier AI,per-operation,0,327.29,147.78,Medium,7
+2026-01-12,Ops,emp_022,Limor Ashkenazi,Notion AI,per-seat,25,8.80,14.17,Medium,14
+2026-01-12,Ops,emp_023,Dor Kagan,Zapier AI,per-operation,0,265.11,192.88,Medium,6
+2026-01-13,Marketing,emp_010,Omer Peretz,Copy.ai,per-seat,5,37.81,7.32,Medium,5
+2026-01-13,Ops,emp_023,Dor Kagan,Claude API,per-token,0,53.47,21.56,Medium,10
+2026-01-14,R&D,emp_005,Eitan Levy,Cursor,per-seat,10,321.19,38.98,High,4
+2026-01-15,R&D,emp_003,Ariel Cohen,Gemini API,per-token,0,5.92,83.52,High,7
+2026-01-17,Marketing,emp_009,Shira Goldberg,Jasper,per-seat,6,56.02,9.07,Medium,5
+2026-01-18,R&D,emp_002,Maya Shapiro,Claude API,per-token,0,44.16,28.70,High,3
+2026-01-20,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,34.26,0.72,Low,40
+2026-01-22,R&D,emp_005,Eitan Levy,Gemini API,per-token,0,13.24,23.88,High,6
+2026-01-22,R&D,emp_005,Eitan Levy,ChatGPT Plus,per-seat,12,22.79,5.70,Medium,13
+2026-01-23,R&D,emp_001,Lior Ben-David,Cursor,per-seat,10,290.69,34.72,High,8
+2026-01-23,R&D,emp_002,Maya Shapiro,GitHub Copilot,per-seat,15,474.69,28.31,High,10
+2026-01-23,R&D,emp_005,Eitan Levy,Cursor,per-seat,10,345.11,26.60,High,9
+2026-01-23,Marketing,emp_009,Shira Goldberg,ChatGPT Plus,per-seat,12,20.63,7.48,Low,4
+2026-01-24,R&D,emp_003,Ariel Cohen,Gemini API,per-token,0,14.01,22.25,High,7
+2026-01-26,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,425.91,13.84,Low,52
+2026-01-27,R&D,emp_002,Maya Shapiro,Gemini API,per-token,0,10.97,27.24,Medium,10
+2026-01-27,R&D,emp_003,Ariel Cohen,Cursor,per-seat,10,297.00,27.71,High,14
+2026-01-27,R&D,emp_008,Tal Rosen,ChatGPT Plus,per-seat,12,19.76,1.95,Low,12
+2026-01-28,Marketing,emp_009,Shira Goldberg,Midjourney,per-seat,20,26.12,6.19,Low,12
+2026-02-01,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,25.86,0.67,Low,70
+2026-02-02,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,421.43,30.83,High,4
+2026-02-02,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,25.87,5.41,Low,14
+2026-02-02,Customer Support,emp_014,Amir Cohen,ChatGPT Plus,per-seat,12,18.29,6.25,Low,14
+2026-02-02,Customer Support,emp_018,Hila Friedman,ChatGPT Plus,per-seat,12,21.60,7.05,Low,6
+2026-02-02,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,409.57,9.19,Low,20
+2026-02-03,R&D,emp_001,Lior Ben-David,ChatGPT Plus,per-seat,12,20.10,7.26,Medium,3
+2026-02-03,R&D,emp_002,Maya Shapiro,Claude API,per-token,0,39.95,26.40,High,13
+2026-02-03,R&D,emp_002,Maya Shapiro,Gemini API,per-token,0,12.43,24.89,High,10
+2026-02-03,R&D,emp_003,Ariel Cohen,Claude API,per-token,0,42.70,26.10,High,11
+2026-02-03,Marketing,emp_009,Shira Goldberg,ChatGPT Plus,per-seat,12,19.98,5.02,Low,8
+2026-02-03,Marketing,emp_011,Rachel Stern,Canva Magic Studio,per-seat,8,16.33,4.27,Low,8
+2026-02-03,Marketing,emp_012,Ben Avraham,Copy.ai,per-seat,5,33.66,5.86,Low,12
+2026-02-03,Marketing,emp_013,Michal Dayan,Jasper,per-seat,6,52.47,7.91,Medium,3
+2026-02-03,Customer Support,emp_018,Hila Friedman,Zendesk AI,per-resolution,0,983.27,193.73,Medium,9
+2026-02-03,Ops,emp_023,Dor Kagan,Notion AI,per-seat,25,8.98,10.11,Low,7
+2026-02-03,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,420.87,9.61,Low,36
+2026-02-03,R&D,emp_008,Tal Rosen,ChatGPT Plus,per-seat,12,23.99,1.95,Low,30
+2026-02-04,Customer Support,emp_017,Ron Israeli,Intercom Fin,per-resolution,0,1259.71,333.81,Medium,10
+2026-02-04,Customer Support,emp_017,Ron Israeli,Zendesk AI,per-resolution,0,829.77,188.47,Medium,12
+2026-02-04,Ops,emp_023,Dor Kagan,Claude API,per-token,0,45.31,28.38,Medium,11
+2026-02-04,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,26.34,0.76,Low,65
+2026-02-05,R&D,emp_005,Eitan Levy,Cursor,per-seat,10,311.85,34.60,High,9
+2026-02-05,R&D,emp_006,Dana Katz,ChatGPT Plus,per-seat,12,21.51,5.96,Low,12
+2026-02-05,Ops,emp_021,Nir Hazan,Claude API,per-token,0,44.87,23.60,High,14
+2026-02-05,Customer Support,emp_019,Gal Schwartz,Claude API,per-token,0,130.20,7.54,Low,90
+2026-02-06,Marketing,emp_012,Ben Avraham,ChatGPT Plus,per-seat,12,22.34,6.19,Low,13
+2026-02-06,Marketing,emp_012,Ben Avraham,Jasper,per-seat,6,57.40,8.15,Low,4
+2026-02-06,Customer Support,emp_016,Yael Barak,Zendesk AI,per-resolution,0,873.92,237.44,Medium,6
+2026-02-06,Customer Support,emp_019,Gal Schwartz,Claude API,per-token,0,39.29,27.24,High,9
+2026-02-06,Ops,emp_020,Itay Berkowitz,Zapier AI,per-operation,0,258.20,180.84,Medium,12
+2026-02-07,R&D,emp_001,Lior Ben-David,GitHub Copilot,per-seat,15,442.36,23.28,High,9
+2026-02-07,R&D,emp_003,Ariel Cohen,Gemini API,per-token,0,11.83,20.74,Medium,8
+2026-02-07,R&D,emp_007,Yoav Mizrahi,GitHub Copilot,per-seat,15,443.05,24.27,High,5
+2026-02-07,R&D,emp_007,Yoav Mizrahi,Claude API,per-token,0,41.57,26.99,High,13
+2026-02-07,Marketing,emp_009,Shira Goldberg,Jasper,per-seat,6,45.86,8.01,Medium,15
+2026-02-07,Customer Support,emp_016,Yael Barak,ChatGPT Plus,per-seat,12,18.80,7.28,Medium,9
+2026-02-07,Ops,emp_022,Limor Ashkenazi,Otter.ai,per-seat,10,8.17,6.73,Low,11
+2026-02-08,R&D,emp_005,Eitan Levy,Gemini API,per-token,0,10.29,22.86,High,14
+2026-02-08,Marketing,emp_010,Omer Peretz,Copy.ai,per-seat,5,32.49,5.99,Medium,12
+2026-02-08,Marketing,emp_013,Michal Dayan,Canva Magic Studio,per-seat,8,16.46,4.13,Low,14
+2026-02-09,Marketing,emp_013,Michal Dayan,Midjourney,per-seat,20,35.37,6.02,Low,13
+2026-02-09,Ops,emp_020,Itay Berkowitz,Notion AI,per-seat,25,7.29,10.62,Low,12
+2026-02-09,Ops,emp_020,Itay Berkowitz,Otter.ai,per-seat,10,7.84,5.69,Low,14
+2026-02-10,R&D,emp_001,Lior Ben-David,Cursor,per-seat,10,289.90,30.16,High,15
+2026-02-10,R&D,emp_002,Maya Shapiro,GitHub Copilot,per-seat,15,460.03,30.83,High,13
+2026-02-10,R&D,emp_006,Dana Katz,Claude API,per-token,0,53.25,28.06,High,13
+2026-02-10,Customer Support,emp_014,Amir Cohen,Intercom Fin,per-resolution,0,1042.49,408.18,Medium,5
+2026-02-10,Customer Support,emp_019,Gal Schwartz,ChatGPT Plus,per-seat,12,21.83,6.31,Low,10
+2026-02-10,Ops,emp_021,Nir Hazan,Zapier AI,per-operation,0,297.26,155.70,High,12
+2026-02-10,Ops,emp_022,Limor Ashkenazi,Notion AI,per-seat,25,8.16,9.86,Medium,10
+2026-02-10,Ops,emp_023,Dor Kagan,Zapier AI,per-operation,0,306.30,165.26,Medium,6
+2026-02-11,R&D,emp_004,Noa Friedman,GitHub Copilot,per-seat,15,412.47,23.89,High,9
+2026-02-11,R&D,emp_008,Tal Rosen,ChatGPT Plus,per-seat,12,23.35,5.84,Low,5
+2026-02-11,Customer Support,emp_015,Tamar Levi,Intercom Fin,per-resolution,0,1009.38,394.89,High,12
+2026-02-12,R&D,emp_005,Eitan Levy,ChatGPT Plus,per-seat,12,19.04,6.42,Low,5
+2026-02-12,Marketing,emp_010,Omer Peretz,Canva Magic Studio,per-seat,8,19.74,3.35,Low,10
+2026-02-12,Customer Support,emp_015,Tamar Levi,Zendesk AI,per-resolution,0,851.45,249.31,Medium,8
+2026-02-13,R&D,emp_003,Ariel Cohen,Cursor,per-seat,10,331.85,34.43,High,12
+2026-02-13,Marketing,emp_009,Shira Goldberg,Midjourney,per-seat,20,26.04,4.43,Low,13
+2026-02-14,R&D,emp_004,Noa Friedman,ChatGPT Plus,per-seat,12,20.30,6.89,Medium,12
+2026-02-14,Marketing,emp_010,Omer Peretz,Jasper,per-seat,6,51.92,11.12,Medium,15
+2026-02-16,R&D,emp_005,Eitan Levy,Cursor,per-seat,10,315.82,34.56,High,6
+2026-02-16,R&D,emp_005,Eitan Levy,Gemini API,per-token,0,14.25,20.97,High,7
+2026-02-19,R&D,emp_003,Ariel Cohen,Cursor,per-seat,10,296.05,37.15,High,4
+2026-02-19,Marketing,emp_009,Shira Goldberg,Jasper,per-seat,6,47.84,10.66,Medium,10
+2026-02-23,R&D,emp_003,Ariel Cohen,Gemini API,per-token,0,5.89,85.26,High,14
+2026-02-24,R&D,emp_003,Ariel Cohen,Claude API,per-token,0,39.01,24.18,High,14
+2026-02-24,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,451.07,13.75,Low,60
+2026-02-25,R&D,emp_001,Lior Ben-David,Cursor,per-seat,10,276.55,32.72,High,5
+2026-02-25,Marketing,emp_009,Shira Goldberg,Midjourney,per-seat,20,33.17,6.15,Low,12
+2026-02-25,Customer Support,emp_015,Tamar Levi,Intercom Fin,per-resolution,0,984.47,322.58,Medium,7
+2026-02-27,R&D,emp_002,Maya Shapiro,Gemini API,per-token,0,11.01,18.43,Medium,14
+2026-03-01,R&D,emp_003,Ariel Cohen,Claude API,per-token,0,51.54,22.59,High,9
+2026-03-01,Marketing,emp_010,Omer Peretz,Canva Magic Studio,per-seat,8,18.28,3.46,Low,3
+2026-03-02,R&D,emp_006,Dana Katz,ChatGPT Plus,per-seat,12,18.36,6.33,Low,11
+2026-03-02,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,27.39,5.87,Low,8
+2026-03-02,Marketing,emp_012,Ben Avraham,Copy.ai,per-seat,5,42.70,5.93,Low,8
+2026-03-02,Customer Support,emp_017,Ron Israeli,Zendesk AI,per-resolution,0,832.46,198.68,Medium,13
+2026-03-02,Ops,emp_020,Itay Berkowitz,Notion AI,per-seat,25,7.28,10.37,Low,10
+2026-03-03,R&D,emp_002,Maya Shapiro,Gemini API,per-token,0,13.29,18.73,Medium,12
+2026-03-03,R&D,emp_005,Eitan Levy,Gemini API,per-token,0,13.50,23.22,Medium,12
+2026-03-03,R&D,emp_006,Dana Katz,Claude API,per-token,0,44.41,27.44,High,14
+2026-03-03,Marketing,emp_013,Michal Dayan,Midjourney,per-seat,20,25.60,4.58,Low,5
+2026-03-03,Ops,emp_022,Limor Ashkenazi,Notion AI,per-seat,25,8.12,11.76,Low,11
+2026-03-04,R&D,emp_001,Lior Ben-David,ChatGPT Plus,per-seat,12,17.33,6.88,Low,7
+2026-03-04,R&D,emp_004,Noa Friedman,GitHub Copilot,per-seat,15,383.96,32.48,High,14
+2026-03-04,Marketing,emp_010,Omer Peretz,Jasper,per-seat,6,52.17,7.97,Medium,14
+2026-03-04,Ops,emp_021,Nir Hazan,Claude API,per-token,0,39.63,21.04,High,6
+2026-03-05,R&D,emp_002,Maya Shapiro,GitHub Copilot,per-seat,15,383.95,30.31,High,5
+2026-03-05,R&D,emp_002,Maya Shapiro,Claude API,per-token,0,43.33,22.92,Medium,13
+2026-03-05,Customer Support,emp_015,Tamar Levi,Intercom Fin,per-resolution,0,1140.07,337.58,Medium,10
+2026-03-05,Ops,emp_020,Itay Berkowitz,Zapier AI,per-operation,0,305.48,143.86,Medium,6
+2026-03-05,Ops,emp_023,Dor Kagan,Zapier AI,per-operation,0,303.11,176.21,High,5
+2026-03-05,Ops,emp_023,Dor Kagan,Notion AI,per-seat,25,7.07,14.34,Medium,14
+2026-03-06,R&D,emp_003,Ariel Cohen,Cursor,per-seat,10,333.02,28.71,High,4
+2026-03-06,Marketing,emp_012,Ben Avraham,ChatGPT Plus,per-seat,12,19.38,5.83,Medium,9
+2026-03-06,Marketing,emp_012,Ben Avraham,Jasper,per-seat,6,54.26,9.94,Medium,8
+2026-03-07,R&D,emp_001,Lior Ben-David,GitHub Copilot,per-seat,15,401.97,23.11,High,12
+2026-03-07,R&D,emp_005,Eitan Levy,ChatGPT Plus,per-seat,12,20.80,7.38,Low,9
+2026-03-07,R&D,emp_008,Tal Rosen,ChatGPT Plus,per-seat,12,17.94,5.58,Low,13
+2026-03-07,R&D,emp_008,Tal Rosen,ChatGPT Plus,per-seat,12,23.08,2.01,Low,12
+2026-03-09,Marketing,emp_009,Shira Goldberg,Midjourney,per-seat,20,31.74,5.20,Low,11
+2026-03-09,Customer Support,emp_016,Yael Barak,ChatGPT Plus,per-seat,12,22.97,6.76,Low,4
+2026-03-10,R&D,emp_001,Lior Ben-David,Cursor,per-seat,10,255.93,29.50,High,7
+2026-03-10,R&D,emp_007,Yoav Mizrahi,GitHub Copilot,per-seat,15,409.70,31.11,Medium,6
+2026-03-10,R&D,emp_007,Yoav Mizrahi,Claude API,per-token,0,47.13,26.55,High,5
+2026-03-10,Marketing,emp_009,Shira Goldberg,Jasper,per-seat,6,55.02,10.64,Medium,4
+2026-03-10,Marketing,emp_011,Rachel Stern,Canva Magic Studio,per-seat,8,20.31,4.65,Low,4
+2026-03-10,Marketing,emp_013,Michal Dayan,Jasper,per-seat,6,46.57,8.79,Medium,12
+2026-03-10,Customer Support,emp_015,Tamar Levi,Zendesk AI,per-resolution,0,740.72,194.04,Medium,8
+2026-03-10,Customer Support,emp_018,Hila Friedman,Zendesk AI,per-resolution,0,738.25,227.38,Medium,13
+2026-03-10,Customer Support,emp_019,Gal Schwartz,ChatGPT Plus,per-seat,12,21.66,6.31,Medium,7
+2026-03-10,Ops,emp_020,Itay Berkowitz,Otter.ai,per-seat,10,8.70,6.43,Low,13
+2026-03-10,Ops,emp_022,Limor Ashkenazi,Otter.ai,per-seat,10,8.81,4.82,Low,6
+2026-03-10,Ops,emp_023,Dor Kagan,Claude API,per-token,0,47.82,20.48,Medium,8
+2026-03-10,R&D,emp_003,Ariel Cohen,Gemini API,per-token,0,5.97,82.24,High,9
+2026-03-11,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,455.97,27.08,Medium,8
+2026-03-11,Marketing,emp_009,Shira Goldberg,ChatGPT Plus,per-seat,12,22.36,7.21,Low,4
+2026-03-11,Customer Support,emp_014,Amir Cohen,Intercom Fin,per-resolution,0,907.03,311.36,Medium,11
+2026-03-11,Customer Support,emp_014,Amir Cohen,ChatGPT Plus,per-seat,12,17.91,5.70,Low,10
+2026-03-11,Customer Support,emp_017,Ron Israeli,Intercom Fin,per-resolution,0,969.06,373.56,High,13
+2026-03-11,Customer Support,emp_018,Hila Friedman,ChatGPT Plus,per-seat,12,19.73,5.13,Medium,3
+2026-03-11,Customer Support,emp_019,Gal Schwartz,Claude API,per-token,0,50.58,31.00,Medium,3
+2026-03-11,Ops,emp_021,Nir Hazan,Zapier AI,per-operation,0,333.12,180.71,Medium,7
+2026-03-12,R&D,emp_005,Eitan Levy,Cursor,per-seat,10,256.37,33.52,High,6
+2026-03-12,Marketing,emp_013,Michal Dayan,Canva Magic Studio,per-seat,8,16.49,3.86,Low,11
+2026-03-12,Customer Support,emp_016,Yael Barak,Zendesk AI,per-resolution,0,793.67,212.43,Medium,12
+2026-03-13,R&D,emp_003,Ariel Cohen,Gemini API,per-token,0,10.52,24.04,High,12
+2026-03-13,R&D,emp_004,Noa Friedman,ChatGPT Plus,per-seat,12,21.37,7.45,Low,7
+2026-03-13,Marketing,emp_010,Omer Peretz,Copy.ai,per-seat,5,35.04,6.01,Medium,9
+2026-03-14,Customer Support,emp_019,Gal Schwartz,Claude API,per-token,0,98.97,6.69,Low,30
+2026-03-16,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,27.27,0.67,Low,55
+2026-03-18,R&D,emp_001,Lior Ben-David,ChatGPT Plus,per-seat,12,17.52,5.36,Medium,12
+2026-03-18,R&D,emp_005,Eitan Levy,Gemini API,per-token,0,10.84,25.44,Medium,12
+2026-03-18,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,426.78,8.98,Low,28
+2026-03-20,R&D,emp_002,Maya Shapiro,Claude API,per-token,0,45.20,20.51,High,6
+2026-03-20,Marketing,emp_009,Shira Goldberg,ChatGPT Plus,per-seat,12,20.96,4.82,Low,15
+2026-03-21,R&D,emp_002,Maya Shapiro,Gemini API,per-token,0,10.88,25.88,Medium,8
+2026-03-22,R&D,emp_001,Lior Ben-David,GitHub Copilot,per-seat,15,439.82,29.60,High,9
+2026-03-25,R&D,emp_005,Eitan Levy,Cursor,per-seat,10,351.63,28.07,High,14
+2026-03-25,Customer Support,emp_015,Tamar Levi,Zendesk AI,per-resolution,0,956.20,243.46,Medium,8
+2026-03-26,R&D,emp_003,Ariel Cohen,Gemini API,per-token,0,13.64,20.70,High,5
+2026-03-26,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,344.77,10.47,Low,40
+2026-03-27,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,391.95,13.44,Low,40
+2026-03-27,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,29.64,0.73,Low,15
+2026-04-01,R&D,emp_001,Lior Ben-David,Cursor,per-seat,10,308.19,33.98,High,6
+2026-04-01,Customer Support,emp_014,Amir Cohen,Intercom Fin,per-resolution,0,1252.12,420.86,Medium,9
+2026-04-02,Customer Support,emp_015,Tamar Levi,Zendesk AI,per-resolution,0,964.85,222.24,Medium,7
+2026-04-03,Marketing,emp_012,Ben Avraham,ChatGPT Plus,per-seat,12,19.21,5.81,Low,10
+2026-04-03,Ops,emp_023,Dor Kagan,Zapier AI,per-operation,0,256.57,155.23,Medium,6
+2026-04-03,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,33.17,0.61,Low,35
+2026-04-04,R&D,emp_001,Lior Ben-David,GitHub Copilot,per-seat,15,376.47,26.30,Medium,3
+2026-04-04,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,423.92,26.04,Medium,7
+2026-04-04,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,30.06,5.82,Low,10
+2026-04-04,Marketing,emp_011,Rachel Stern,Canva Magic Studio,per-seat,8,19.32,4.55,Low,10
+2026-04-04,Ops,emp_020,Itay Berkowitz,Zapier AI,per-operation,0,307.48,146.01,High,3
+2026-04-04,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,359.98,12.36,Low,48
+2026-04-05,Marketing,emp_009,Shira Goldberg,Jasper,per-seat,6,58.42,9.74,Medium,5
+2026-04-05,Marketing,emp_010,Omer Peretz,Jasper,per-seat,6,58.58,8.98,Medium,10
+2026-04-05,Marketing,emp_012,Ben Avraham,Copy.ai,per-seat,5,40.02,7.34,Low,9
+2026-04-05,Customer Support,emp_017,Ron Israeli,Intercom Fin,per-resolution,0,1010.94,348.08,Medium,4
+2026-04-05,Customer Support,emp_017,Ron Israeli,Zendesk AI,per-resolution,0,816.25,205.75,Medium,11
+2026-04-05,Ops,emp_020,Itay Berkowitz,Otter.ai,per-seat,10,8.22,6.00,Low,8
+2026-04-06,Customer Support,emp_019,Gal Schwartz,ChatGPT Plus,per-seat,12,18.85,6.58,Low,12
+2026-04-06,Ops,emp_021,Nir Hazan,Claude API,per-token,0,48.08,26.55,High,9
+2026-04-07,R&D,emp_001,Lior Ben-David,ChatGPT Plus,per-seat,12,18.92,7.22,Low,6
+2026-04-07,R&D,emp_007,Yoav Mizrahi,GitHub Copilot,per-seat,15,379.37,25.78,High,8
+2026-04-07,Marketing,emp_013,Michal Dayan,Canva Magic Studio,per-seat,8,17.77,3.21,Low,4
+2026-04-07,Customer Support,emp_014,Amir Cohen,ChatGPT Plus,per-seat,12,21.23,6.22,Low,13
+2026-04-07,Customer Support,emp_018,Hila Friedman,Zendesk AI,per-resolution,0,750.46,234.98,Medium,12
+2026-04-07,Customer Support,emp_019,Gal Schwartz,Claude API,per-token,0,41.41,27.19,Medium,15
+2026-04-08,R&D,emp_002,Maya Shapiro,Claude API,per-token,0,40.75,27.26,High,7
+2026-04-08,R&D,emp_005,Eitan Levy,Cursor,per-seat,10,275.72,30.30,High,11
+2026-04-08,R&D,emp_005,Eitan Levy,Gemini API,per-token,0,12.59,24.34,Medium,13
+2026-04-08,R&D,emp_007,Yoav Mizrahi,Claude API,per-token,0,46.31,24.26,High,4
+2026-04-08,Marketing,emp_009,Shira Goldberg,ChatGPT Plus,per-seat,12,22.50,5.92,Low,12
+2026-04-08,Marketing,emp_013,Michal Dayan,Jasper,per-seat,6,55.15,7.22,Medium,15
+2026-04-08,Customer Support,emp_016,Yael Barak,Zendesk AI,per-resolution,0,793.54,209.46,Medium,6
+2026-04-08,Ops,emp_022,Limor Ashkenazi,Otter.ai,per-seat,10,8.75,7.25,Low,11
+2026-04-08,Ops,emp_023,Dor Kagan,Notion AI,per-seat,25,8.67,9.95,Medium,12
+2026-04-09,R&D,emp_003,Ariel Cohen,Gemini API,per-token,0,12.12,25.25,Medium,4
+2026-04-09,R&D,emp_003,Ariel Cohen,Cursor,per-seat,10,299.52,38.54,High,5
+2026-04-09,R&D,emp_004,Noa Friedman,ChatGPT Plus,per-seat,12,22.00,5.10,Medium,15
+2026-04-09,Customer Support,emp_016,Yael Barak,ChatGPT Plus,per-seat,12,19.56,6.20,Medium,7
+2026-04-09,Ops,emp_023,Dor Kagan,Claude API,per-token,0,50.47,26.27,Medium,7
+2026-04-09,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,444.71,12.02,Low,32
+2026-04-09,Customer Support,emp_019,Gal Schwartz,Claude API,per-token,0,96.08,7.24,Low,18
+2026-04-10,R&D,emp_002,Maya Shapiro,GitHub Copilot,per-seat,15,390.65,25.83,Medium,12
+2026-04-10,R&D,emp_003,Ariel Cohen,Claude API,per-token,0,52.39,20.39,High,5
+2026-04-10,R&D,emp_004,Noa Friedman,GitHub Copilot,per-seat,15,445.20,28.65,High,4
+2026-04-10,R&D,emp_006,Dana Katz,ChatGPT Plus,per-seat,12,18.56,5.97,Low,4
+2026-04-10,R&D,emp_006,Dana Katz,Claude API,per-token,0,44.45,21.53,Medium,14
+2026-04-10,Marketing,emp_013,Michal Dayan,Midjourney,per-seat,20,26.83,5.46,Low,5
+2026-04-11,R&D,emp_008,Tal Rosen,ChatGPT Plus,per-seat,12,21.04,7.09,Low,13
+2026-04-11,Marketing,emp_010,Omer Peretz,Canva Magic Studio,per-seat,8,17.19,3.67,Low,7
+2026-04-11,Marketing,emp_012,Ben Avraham,Jasper,per-seat,6,42.13,8.26,Low,5
+2026-04-11,Customer Support,emp_018,Hila Friedman,ChatGPT Plus,per-seat,12,18.50,6.31,Low,5
+2026-04-12,Marketing,emp_009,Shira Goldberg,Midjourney,per-seat,20,30.25,4.87,Low,11
+2026-04-12,Customer Support,emp_015,Tamar Levi,Intercom Fin,per-resolution,0,1192.96,299.03,Medium,11
+2026-04-13,R&D,emp_002,Maya Shapiro,Gemini API,per-token,0,11.18,24.53,Medium,9
+2026-04-13,R&D,emp_005,Eitan Levy,ChatGPT Plus,per-seat,12,22.60,5.72,Medium,13
+2026-04-13,Marketing,emp_010,Omer Peretz,Copy.ai,per-seat,5,36.18,6.26,Low,4
+2026-04-13,Ops,emp_020,Itay Berkowitz,Notion AI,per-seat,25,9.01,13.26,Low,9
+2026-04-14,Ops,emp_021,Nir Hazan,Zapier AI,per-operation,0,344.77,172.08,Medium,10
+2026-04-14,Ops,emp_022,Limor Ashkenazi,Notion AI,per-seat,25,8.17,11.82,Low,4
+2026-04-15,R&D,emp_008,Tal Rosen,ChatGPT Plus,per-seat,12,23.34,2.11,Low,33
+2026-04-16,Marketing,emp_009,Shira Goldberg,Midjourney,per-seat,20,27.82,4.89,Low,12
+2026-04-16,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,382.95,10.91,Low,56
+2026-04-18,R&D,emp_003,Ariel Cohen,Cursor,per-seat,10,305.63,28.63,High,10
+2026-04-19,R&D,emp_001,Lior Ben-David,GitHub Copilot,per-seat,15,438.47,32.73,Medium,14
+2026-04-19,Marketing,emp_009,Shira Goldberg,Jasper,per-seat,6,45.88,8.91,Medium,6
+2026-04-20,R&D,emp_003,Ariel Cohen,Gemini API,per-token,0,6.00,90.65,High,9
+2026-04-21,Customer Support,emp_015,Tamar Levi,Intercom Fin,per-resolution,0,1104.20,380.05,Medium,11
+2026-04-22,R&D,emp_002,Maya Shapiro,Claude API,per-token,0,51.07,21.62,Medium,9
+2026-04-23,R&D,emp_002,Maya Shapiro,GitHub Copilot,per-seat,15,344.45,31.76,High,5
+2026-04-27,Marketing,emp_009,Shira Goldberg,ChatGPT Plus,per-seat,12,17.13,7.35,Medium,11
+2026-04-27,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,32.49,0.74,Low,70
+2026-05-01,R&D,emp_003,Ariel Cohen,Claude API,per-token,0,38.59,23.73,High,13
+2026-05-02,R&D,emp_005,Eitan Levy,Cursor,per-seat,10,337.23,35.75,High,14
+2026-05-02,Marketing,emp_013,Michal Dayan,Canva Magic Studio,per-seat,8,16.98,4.46,Low,10
+2026-05-02,Customer Support,emp_015,Tamar Levi,Intercom Fin,per-resolution,0,1058.97,308.14,High,5
+2026-05-02,Ops,emp_020,Itay Berkowitz,Otter.ai,per-seat,10,8.94,7.22,Low,5
+2026-05-02,Ops,emp_022,Limor Ashkenazi,Notion AI,per-seat,25,8.01,14.88,Low,5
+2026-05-03,R&D,emp_007,Yoav Mizrahi,GitHub Copilot,per-seat,15,351.73,32.56,High,11
+2026-05-03,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,35.07,4.23,Low,7
+2026-05-03,Marketing,emp_013,Michal Dayan,Midjourney,per-seat,20,29.97,4.32,Low,13
+2026-05-03,Ops,emp_020,Itay Berkowitz,Notion AI,per-seat,25,8.08,14.39,Low,10
+2026-05-04,R&D,emp_005,Eitan Levy,Gemini API,per-token,0,10.41,23.06,Medium,8
+2026-05-05,R&D,emp_001,Lior Ben-David,GitHub Copilot,per-seat,15,397.80,31.12,Medium,5
+2026-05-05,R&D,emp_006,Dana Katz,Claude API,per-token,0,50.93,30.06,High,7
+2026-05-05,Marketing,emp_009,Shira Goldberg,Jasper,per-seat,6,55.07,9.04,Medium,5
+2026-05-05,Marketing,emp_009,Shira Goldberg,ChatGPT Plus,per-seat,12,17.62,6.96,Medium,13
+2026-05-05,Marketing,emp_010,Omer Peretz,Jasper,per-seat,6,54.88,9.34,Medium,5
+2026-05-05,Marketing,emp_013,Michal Dayan,Jasper,per-seat,6,42.48,11.01,Low,4
+2026-05-05,Ops,emp_023,Dor Kagan,Notion AI,per-seat,25,9.55,11.94,Low,5
+2026-05-06,R&D,emp_003,Ariel Cohen,Gemini API,per-token,0,12.95,19.54,High,5
+2026-05-06,R&D,emp_003,Ariel Cohen,Cursor,per-seat,10,331.37,39.72,High,10
+2026-05-06,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,417.34,23.86,Medium,4
+2026-05-06,Customer Support,emp_014,Amir Cohen,Intercom Fin,per-resolution,0,943.01,303.64,Medium,4
+2026-05-06,Ops,emp_022,Limor Ashkenazi,Otter.ai,per-seat,10,7.90,5.55,Low,13
+2026-05-06,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,25.94,0.86,Low,50
+2026-05-07,Customer Support,emp_018,Hila Friedman,ChatGPT Plus,per-seat,12,22.91,7.30,Medium,12
+2026-05-07,Marketing,emp_011,Rachel Stern,Midjourney,per-seat,20,25.90,0.80,Low,20
+2026-05-09,R&D,emp_001,Lior Ben-David,ChatGPT Plus,per-seat,12,19.64,5.12,Low,11
+2026-05-09,R&D,emp_002,Maya Shapiro,GitHub Copilot,per-seat,15,379.38,32.47,High,11
+2026-05-09,R&D,emp_004,Noa Friedman,ChatGPT Plus,per-seat,12,17.92,6.45,Medium,4
+2026-05-09,Customer Support,emp_016,Yael Barak,ChatGPT Plus,per-seat,12,19.11,7.13,Low,8
+2026-05-09,Ops,emp_023,Dor Kagan,Zapier AI,per-operation,0,310.92,157.96,Medium,6
+2026-05-09,Ops,emp_023,Dor Kagan,Claude API,per-token,0,43.49,31.18,High,6
+2026-05-10,Marketing,emp_009,Shira Goldberg,Midjourney,per-seat,20,30.44,4.84,Low,9
+2026-05-10,Marketing,emp_012,Ben Avraham,Jasper,per-seat,6,55.55,9.19,Medium,13
+2026-05-10,Customer Support,emp_019,Gal Schwartz,ChatGPT Plus,per-seat,12,18.93,6.95,Medium,5
+2026-05-10,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,399.32,9.49,Low,24
+2026-05-11,R&D,emp_008,Tal Rosen,ChatGPT Plus,per-seat,12,17.92,5.43,Medium,5
+2026-05-11,Marketing,emp_010,Omer Peretz,Canva Magic Studio,per-seat,8,14.99,4.43,Low,5
+2026-05-11,Marketing,emp_012,Ben Avraham,Copy.ai,per-seat,5,34.30,5.61,Medium,10
+2026-05-11,Customer Support,emp_017,Ron Israeli,Intercom Fin,per-resolution,0,1045.71,424.78,Medium,6
+2026-05-11,Customer Support,emp_017,Ron Israeli,Zendesk AI,per-resolution,0,950.11,187.89,Medium,14
+2026-05-12,R&D,emp_001,Lior Ben-David,Cursor,per-seat,10,308.38,38.85,High,8
+2026-05-12,R&D,emp_005,Eitan Levy,ChatGPT Plus,per-seat,12,23.36,6.67,Low,6
+2026-05-12,Marketing,emp_011,Rachel Stern,Canva Magic Studio,per-seat,8,16.10,4.56,Low,14
+2026-05-12,Customer Support,emp_014,Amir Cohen,ChatGPT Plus,per-seat,12,22.83,5.29,Low,11
+2026-05-12,Customer Support,emp_016,Yael Barak,Zendesk AI,per-resolution,0,816.39,244.73,Medium,12
+2026-05-12,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,469.31,13.09,Low,24
+2026-05-12,R&D,emp_008,Tal Rosen,ChatGPT Plus,per-seat,12,22.76,2.05,Low,33
+2026-05-13,R&D,emp_002,Maya Shapiro,Gemini API,per-token,0,13.86,24.06,Medium,7
+2026-05-13,R&D,emp_004,Noa Friedman,GitHub Copilot,per-seat,15,430.14,32.56,High,14
+2026-05-13,R&D,emp_006,Dana Katz,ChatGPT Plus,per-seat,12,21.98,6.01,Low,4
+2026-05-13,R&D,emp_007,Yoav Mizrahi,Claude API,per-token,0,51.94,30.73,High,10
+2026-05-13,Marketing,emp_012,Ben Avraham,ChatGPT Plus,per-seat,12,23.49,6.99,Medium,12
+2026-05-13,Ops,emp_021,Nir Hazan,Zapier AI,per-operation,0,298.06,153.53,Medium,10
+2026-05-13,Ops,emp_021,Nir Hazan,Claude API,per-token,0,42.00,24.24,High,3
+2026-05-14,R&D,emp_002,Maya Shapiro,Claude API,per-token,0,50.38,20.09,High,4
+2026-05-14,Marketing,emp_010,Omer Peretz,Copy.ai,per-seat,5,32.66,7.32,Medium,10
+2026-05-14,Customer Support,emp_015,Tamar Levi,Zendesk AI,per-resolution,0,782.82,246.64,Medium,4
+2026-05-14,Customer Support,emp_018,Hila Friedman,Zendesk AI,per-resolution,0,768.14,168.45,Medium,7
+2026-05-14,Customer Support,emp_019,Gal Schwartz,Claude API,per-token,0,51.92,25.71,High,8
+2026-05-14,Ops,emp_020,Itay Berkowitz,Zapier AI,per-operation,0,260.51,187.93,Medium,14
+2026-05-16,Marketing,emp_009,Shira Goldberg,ChatGPT Plus,per-seat,12,22.06,7.20,Medium,7
+2026-05-17,R&D,emp_001,Lior Ben-David,GitHub Copilot,per-seat,15,341.49,24.13,High,14
+2026-05-17,Marketing,emp_009,Shira Goldberg,Jasper,per-seat,6,48.78,7.32,Medium,11
+2026-05-20,R&D,emp_001,Lior Ben-David,ChatGPT Plus,per-seat,12,21.82,7.49,Low,13
+2026-05-20,R&D,emp_005,Eitan Levy,ChatGPT Plus,per-seat,12,21.86,5.32,Low,14
+2026-05-20,R&D,emp_008,Tal Rosen,GitHub Copilot,per-seat,15,373.74,11.77,Low,24
+2026-05-20,R&D,emp_003,Ariel Cohen,Gemini API,per-token,0,6.14,102.06,High,5
+2026-05-23,R&D,emp_003,Ariel Cohen,Claude API,per-token,0,42.60,21.71,High,9
+2026-05-24,Customer Support,emp_019,Gal Schwartz,Claude API,per-token,0,106.93,7.46,Low,60
+2026-05-27,R&D,emp_002,Maya Shapiro,Claude API,per-token,0,53.70,31.17,High,6
+2026-05-27,R&D,emp_002,Maya Shapiro,Gemini API,per-token,0,10.79,19.04,Medium,4
+2026-05-28,R&D,emp_001,Lior Ben-David,Cursor,per-seat,10,330.76,32.33,High,10
+2026-05-28,R&D,emp_005,Eitan Levy,Gemini API,per-token,0,13.94,25.91,High,6
